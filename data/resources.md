@@ -1,10 +1,18 @@
 # Free Programming Learning Resources
 
-> Atualizado automaticamente em: 2026-12-12 01:22 UTC
+> Atualizado automaticamente em: 2026-12-12 01:25 UTC
 
-**26 recursos catalogados.**
+**38 recursos catalogados.**
 
 Materiais gratuitos para estudo de programação. Acesso gratuito não significa, necessariamente, licença aberta; consulte a licença e os termos de cada recurso.
+
+## Algoritmos e estruturas de dados
+
+- **[ruvnet/RuView](https://github.com/ruvnet/RuView)**
+  - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 107058
 
 ## Desenvolvimento Web
 
@@ -16,6 +24,44 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Currículo gratuito e aberto para aprender desenvolvimento web.
   - Tipo: Currículo / tutoriais | Acesso: Gratuito | Licença: Consulte a licença do projeto e dos materiais externos
   - Fonte: The Odin Project
+
+## HTML e CSS
+
+- **[avelino/awesome-go](https://github.com/avelino/awesome-go)**
+  - A curated list of awesome Go frameworks, libraries and software
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 199049
+- **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)**
+  - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 174255
+- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**
+  - A collection of MCP servers.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 99059
+- **[react/create-react-app](https://github.com/react/create-react-app)**
+  - Set up a modern web app by running one command.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 103195
+- **[sdmg15/Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)**
+  - :link: Some useful websites for programmers.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 76099
+- **[storybookjs/storybook](https://github.com/storybookjs/storybook)**
+  - Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 91961
+- **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)**
+  - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 265311
 
 ## HTML, CSS e JavaScript
 
@@ -50,11 +96,6 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - GitHub stars: 97309
-- **[pcottle/learnGitBranching](https://github.com/pcottle/learnGitBranching)**
-  - An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 34324
 - **[phaserjs/phaser](https://github.com/phaserjs/phaser)**
   - Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
@@ -65,6 +106,16 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - GitHub stars: 39044
+- **[react/react](https://github.com/react/react)**
+  - The library for web and native user interfaces.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 252538
+- **[sahat/hackathon-starter](https://github.com/sahat/hackathon-starter)**
+  - A boilerplate for Node.js web applications
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 35256
 - **[Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI)**
   - Semantic is a UI component framework based around useful principles from natural language.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
@@ -75,11 +126,6 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - GitHub stars: 66042
-- **[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)**
-  - Create beautiful slides on the web using a coding agent's frontend skills
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 34329
 
 ## Python
 
@@ -117,7 +163,12 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - A collective list of free APIs
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 504348
+  - GitHub stars: 504349
+- **[roboflow/supervision](https://github.com/roboflow/supervision)**
+  - We write your reusable computer vision tools. 💜
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 52028
 - **[run-llama/llama_index](https://github.com/run-llama/llama_index)**
   - LlamaIndex is the document processing platform for AI
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
@@ -128,11 +179,6 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - GitHub stars: 81587
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)**
-  - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 51357
 - **[The Python Tutorial](https://docs.python.org/3/tutorial/)**
   - Tutorial oficial introdutório da linguagem Python.
   - Tipo: Tutorial oficial | Acesso: Gratuito | Licença: Consulte os termos oficiais
@@ -140,10 +186,30 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
 
 ## SQL e bancos de dados
 
+- **[bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)**
+  - Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 67564
+- **[fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp)**
+  - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 74875
 - **[SQLBolt](https://sqlbolt.com/)**
   - Lições interativas para aprender SQL.
   - Tipo: Tutorial / exercícios | Acesso: Gratuito para estudar | Licença: Consulte os termos do site
   - Fonte: SQLBolt
+- **[vsouza/awesome-ios](https://github.com/vsouza/awesome-ios)**
+  - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 54276
+- **[vuejs/awesome-vue](https://github.com/vuejs/awesome-vue)**
+  - 🎉 A curated list of awesome things related to Vue.js
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - GitHub stars: 73434
 
 ---
 
