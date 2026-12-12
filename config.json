@@ -1,0 +1,103 @@
+{
+  "request_timeout_seconds": 20,
+  "github_per_page": 10,
+  "allowed_spdx_licenses": [
+    "MIT",
+    "Apache-2.0",
+    "GPL-3.0",
+    "GPL-3.0-only",
+    "GPL-3.0-or-later",
+    "GPL-2.0",
+    "GPL-2.0-only",
+    "GPL-2.0-or-later",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "CC-BY-4.0",
+    "CC-BY-SA-4.0",
+    "CC0-1.0"
+  ],
+  "curated_resources": [
+    {
+      "title": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/",
+      "category": "HTML, CSS e JavaScript",
+      "description": "Documentação e guias de aprendizagem para tecnologias da Web.",
+      "source": "MDN",
+      "access": "Gratuito para estudar",
+      "license": "Consulte a licença de cada conteúdo",
+      "kind": "Documentação / tutorial"
+    },
+    {
+      "title": "The Python Tutorial",
+      "url": "https://docs.python.org/3/tutorial/",
+      "category": "Python",
+      "description": "Tutorial oficial introdutório da linguagem Python.",
+      "source": "Python.org",
+      "access": "Gratuito",
+      "license": "Consulte os termos oficiais",
+      "kind": "Tutorial oficial"
+    },
+    {
+      "title": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/",
+      "category": "Desenvolvimento Web",
+      "description": "Currículos e exercícios gratuitos de programação e desenvolvimento web.",
+      "source": "freeCodeCamp",
+      "access": "Gratuito",
+      "license": "Consulte a licença de cada material",
+      "kind": "Curso / exercícios"
+    },
+    {
+      "title": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "category": "Desenvolvimento Web",
+      "description": "Currículo gratuito e aberto para aprender desenvolvimento web.",
+      "source": "The Odin Project",
+      "access": "Gratuito",
+      "license": "Consulte a licença do projeto e dos materiais externos",
+      "kind": "Currículo / tutoriais"
+    },
+    {
+      "title": "JavaScript.info",
+      "url": "https://javascript.info/",
+      "category": "JavaScript",
+      "description": "Tutorial estruturado de JavaScript, do básico a tópicos avançados.",
+      "source": "JavaScript.info",
+      "access": "Gratuito para estudar",
+      "license": "Consulte os termos do site",
+      "kind": "Tutorial"
+    },
+    {
+      "title": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "category": "SQL e bancos de dados",
+      "description": "Lições interativas para aprender SQL.",
+      "source": "SQLBolt",
+      "access": "Gratuito para estudar",
+      "license": "Consulte os termos do site",
+      "kind": "Tutorial / exercícios"
+    }
+  ],
+  "github_searches": [
+    {
+      "query": "python tutorial in:name,description,readme language:Python license:mit",
+      "category": "Python"
+    },
+    {
+      "query": "javascript tutorial in:name,description,readme language:JavaScript license:mit",
+      "category": "JavaScript"
+    },
+    {
+      "query": "html css tutorial in:name,description,readme license:mit",
+      "category": "HTML e CSS"
+    },
+    {
+      "query": "learn SQL tutorial in:name,description,readme license:mit",
+      "category": "SQL e bancos de dados"
+    },
+    {
+      "query": "algorithms data structures tutorial in:name,description,readme license:mit",
+      "category": "Algoritmos e estruturas de dados"
+    }
+  ]
+}
