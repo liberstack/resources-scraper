@@ -1,215 +1,675 @@
-# Free Programming Learning Resources
+# Recursos Gratuitos para Aprender Programação
 
-> Atualizado automaticamente em: 2026-12-15 09:02 UTC
+> Atualizado automaticamente em: 2026-12-15 20:25 UTC
 
-**38 recursos catalogados.**
+**133 recursos catalogados.**
 
 Materiais gratuitos para estudo de programação. Acesso gratuito não significa, necessariamente, licença aberta; consulte a licença e os termos de cada recurso.
 
 ## Algoritmos e estruturas de dados
 
+- **[Algorithms (Jeff Erickson)](https://jeffe.cs.illinois.edu/teaching/algorithms/)**
+  - Livro-texto aberto sobre algoritmos, com notas de aula e exercícios.
+  - Tipo: Livro online | Acesso: Gratuito | Licença: CC BY 4.0
+  - Fonte: Jeff Erickson
+- **[VisuAlgo](https://visualgo.net/)**
+  - Visualizações animadas de estruturas de dados e algoritmos.
+  - Tipo: Visualização interativa | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: VisuAlgo
 - **[ruvnet/RuView](https://github.com/ruvnet/RuView)**
   - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 107423
+  - Estrelas no GitHub: 107k+
+- **[WerWolv/ImHex](https://github.com/WerWolv/ImHex)**
+  - 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 56k+
+- **[facebookresearch/faiss](https://github.com/facebookresearch/faiss)**
+  - A library for efficient similarity search and clustering of dense vectors.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 42k+
+- **[jj-vcs/jj](https://github.com/jj-vcs/jj)**
+  - A Git-compatible VCS that is both simple and powerful
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 32k+
+- **[taichi-dev/taichi](https://github.com/taichi-dev/taichi)**
+  - Productive, portable, and performant GPU programming in Python.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 28k+
+- **[norvig/pytudes](https://github.com/norvig/pytudes)**
+  - Python programs, usually short, of considerable difficulty, to perfect particular skills.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 24k+
+- **[pyg-team/pytorch\_geometric](https://github.com/pyg-team/pytorch_geometric)**
+  - Graph Neural Network Library for PyTorch
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 24k+
 
-## Desenvolvimento Web
+## Desenvolvimento web
 
+- **[Curso em Vídeo](https://www.cursoemvideo.com/)**
+  - Cursos gratuitos em português, incluindo Python, HTML, CSS e JavaScript.
+  - Tipo: Curso em vídeo | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: Curso em Vídeo
 - **[freeCodeCamp](https://www.freecodecamp.org/learn/)**
   - Currículos e exercícios gratuitos de programação e desenvolvimento web.
   - Tipo: Curso / exercícios | Acesso: Gratuito | Licença: Consulte a licença de cada material
   - Fonte: freeCodeCamp
+- **[MDN Web Docs](https://developer.mozilla.org/pt-BR/)**
+  - Documentação e guias de aprendizagem para tecnologias da Web (HTML, CSS e JavaScript).
+  - Tipo: Documentação / tutorial | Acesso: Gratuito para estudar | Licença: Consulte a licença de cada conteúdo
+  - Fonte: MDN
+- **[roadmap.sh](https://roadmap.sh/)**
+  - Roteiros visuais de estudo para carreiras e tecnologias de desenvolvimento.
+  - Tipo: Roteiro de estudos | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: roadmap.sh
 - **[The Odin Project](https://www.theodinproject.com/)**
   - Currículo gratuito e aberto para aprender desenvolvimento web.
   - Tipo: Currículo / tutoriais | Acesso: Gratuito | Licença: Consulte a licença do projeto e dos materiais externos
   - Fonte: The Odin Project
 
+## Fundamentos de computação
+
+- **[CS50x (Harvard)](https://cs50.harvard.edu/x/)**
+  - Curso introdutório de ciência da computação e programação de Harvard.
+  - Tipo: Curso em vídeo | Acesso: Gratuito para estudar | Licença: Consulte os termos do curso
+  - Fonte: Harvard / CS50
+- **[Exercism](https://exercism.org/)**
+  - Exercícios de programação em dezenas de linguagens, com mentoria da comunidade.
+  - Tipo: Exercícios | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: Exercism
+- **[Learn X in Y Minutes](https://learnxinyminutes.com/)**
+  - Introduções rápidas à sintaxe de diversas linguagens, em uma única página cada.
+  - Tipo: Referência rápida | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: Learn X in Y Minutes
+
+## Git e ferramentas
+
+- **[Learn Git Branching](https://learngitbranching.js.org/?locale=pt_BR)**
+  - Tutorial visual e interativo de branches e comandos do Git.
+  - Tipo: Exercícios interativos | Acesso: Gratuito | Licença: Consulte os termos do projeto
+  - Fonte: Learn Git Branching
+- **[Pro Git (pt-BR)](https://git-scm.com/book/pt-br/v2)**
+  - Livro oficial sobre Git, em português.
+  - Tipo: Livro online | Acesso: Gratuito | Licença: CC BY-NC-SA 3.0
+  - Fonte: git-scm.com
+- **[The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)**
+  - Curso do MIT sobre shell, editores, controle de versão e outras ferramentas do dia a dia.
+  - Tipo: Curso / notas de aula | Acesso: Gratuito | Licença: Consulte os termos do curso
+  - Fonte: MIT
+
 ## HTML e CSS
 
-- **[avelino/awesome-go](https://github.com/avelino/awesome-go)**
-  - A curated list of awesome Go frameworks, libraries and software
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 199661
+- **[CSS Grid Garden](https://cssgridgarden.com/)**
+  - Jogo interativo para praticar CSS Grid.
+  - Tipo: Exercícios interativos | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: CSS Grid Garden
+- **[Flexbox Froggy](https://flexboxfroggy.com/)**
+  - Jogo interativo para praticar CSS Flexbox.
+  - Tipo: Exercícios interativos | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: Flexbox Froggy
+- **[web.dev Learn](https://web.dev/learn)**
+  - Cursos do Google sobre HTML, CSS, formulários, acessibilidade e desempenho.
+  - Tipo: Curso / tutorial | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: web.dev
 - **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)**
   - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 175615
-- **[punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**
-  - A collection of MCP servers.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Estrelas no GitHub: 175k+
+- **[justjavac/free-programming-books-zh\_CN](https://github.com/justjavac/free-programming-books-zh_CN)**
+  - :books: 免费的计算机编程类中文书籍，欢迎投稿
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
   - Fonte: GitHub
-  - GitHub stars: 99190
+  - Estrelas no GitHub: 119k+
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**
+  - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 106k+
 - **[react/create-react-app](https://github.com/react/create-react-app)**
   - Set up a modern web app by running one command.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 103191
-- **[sdmg15/Best-websites-a-programmer-should-visit](https://github.com/sdmg15/Best-websites-a-programmer-should-visit)**
-  - :link: Some useful websites for programmers.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 76093
+  - Estrelas no GitHub: 103k+
 - **[storybookjs/storybook](https://github.com/storybookjs/storybook)**
   - Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 91941
-- **[trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)**
-  - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 266109
-
-## HTML, CSS e JavaScript
-
-- **[MDN Web Docs](https://developer.mozilla.org/)**
-  - Documentação e guias de aprendizagem para tecnologias da Web.
-  - Tipo: Documentação / tutorial | Acesso: Gratuito para estudar | Licença: Consulte a licença de cada conteúdo
-  - Fonte: MDN
-
-## JavaScript
-
-- **[angular/angular.js](https://github.com/angular/angular.js)**
-  - AngularJS - HTML enhanced for web apps!
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 58390
-- **[anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)**
-  - :zap: Dynamically generated stats for your github readmes
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 79844
-- **[impress/impress.js](https://github.com/impress/impress.js)**
-  - It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 38149
-- **[JavaScript.info](https://javascript.info/)**
-  - Tutorial estruturado de JavaScript, do básico a tópicos avançados.
-  - Tipo: Tutorial | Acesso: Gratuito para estudar | Licença: Consulte os termos do site
-  - Fonte: JavaScript.info
-- **[microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)**
-  - 24 Lessons, 12 Weeks, Get Started as a Web Developer
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 97334
-- **[phaserjs/phaser](https://github.com/phaserjs/phaser)**
-  - Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 41058
-- **[preactjs/preact](https://github.com/preactjs/preact)**
-  - ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 39046
-- **[react/react](https://github.com/react/react)**
-  - The library for web and native user interfaces.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 251391
-- **[sahat/hackathon-starter](https://github.com/sahat/hackathon-starter)**
-  - A boilerplate for Node.js web applications
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 35258
-- **[Semantic-Org/Semantic-UI](https://github.com/Semantic-Org/Semantic-UI)**
-  - Semantic is a UI component framework based around useful principles from natural language.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 50978
-- **[webpack/webpack](https://github.com/webpack/webpack)**
-  - A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through "loaders", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 66011
-
-## Python
-
-- **[charlax/professional-programming](https://github.com/charlax/professional-programming)**
-  - A collection of learning resources for curious software engineers
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 51735
-- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)**
-  - Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 61889
-- **[fastapi/fastapi](https://github.com/fastapi/fastapi)**
-  - FastAPI framework, high performance, easy to learn, fast to code, ready for production
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 105401
-- **[FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)**
-  - 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 71749
-- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**
-  - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 60592
-- **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)**
-  - Curated list of project-based tutorials
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 291551
-- **[public-apis/public-apis](https://github.com/public-apis/public-apis)**
-  - A collective list of free APIs
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 504924
-- **[run-llama/llama_index](https://github.com/run-llama/llama_index)**
-  - LlamaIndex is the document processing platform for AI
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 53265
-- **[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)**
-  - Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 81694
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)**
-  - 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - GitHub stars: 51536
-- **[The Python Tutorial](https://docs.python.org/3/tutorial/)**
-  - Tutorial oficial introdutório da linguagem Python.
-  - Tipo: Tutorial oficial | Acesso: Gratuito | Licença: Consulte os termos oficiais
-  - Fonte: Python.org
-
-## SQL e bancos de dados
-
+  - Estrelas no GitHub: 91k+
 - **[bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)**
   - Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 67591
-- **[fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp)**
-  - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
+  - Estrelas no GitHub: 67k+
+- **[gofiber/fiber](https://github.com/gofiber/fiber)**
+  - ⚡️ Express inspired web framework written in Go
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 74923
+  - Estrelas no GitHub: 40k+
+- **[DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus)**
+  - Fullstack app framework for web, desktop, and mobile.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 40k+
+- **[iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi)**
+  - Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent \| Customize your assistants \| Team them up｜Star if you like it!
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 34k+
+- **[remix-run/remix](https://github.com/remix-run/remix)**
+  - The fully-stacked web framework
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 33k+
+
+## JavaScript
+
+- **[Eloquent JavaScript](https://eloquentjavascript.net/)**
+  - Livro online sobre JavaScript e programação, com exercícios.
+  - Tipo: Livro online | Acesso: Gratuito | Licença: CC BY-NC 3.0
+  - Fonte: Marijn Haverbeke
+- **[JavaScript.info](https://javascript.info/)**
+  - Tutorial estruturado de JavaScript, do básico a tópicos avançados.
+  - Tipo: Tutorial | Acesso: Gratuito para estudar | Licença: Consulte os termos do site
+  - Fonte: JavaScript.info
+- **[react/react](https://github.com/react/react)**
+  - The library for web and native user interfaces.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 251k+
+- **[microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)**
+  - 24 Lessons, 12 Weeks, Get Started as a Web Developer
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 97k+
+- **[anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)**
+  - :zap: Dynamically generated stats for your github readmes
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 79k+
+- **[webpack/webpack](https://github.com/webpack/webpack)**
+  - A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through "loaders", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 66k+
+- **[Leaflet/Leaflet](https://github.com/Leaflet/Leaflet)**
+  - 🍃 number one JavaScript library for interactive maps 🇺🇦
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: BSD-2-Clause
+  - Fonte: GitHub
+  - Estrelas no GitHub: 46k+
+- **[phaserjs/phaser](https://github.com/phaserjs/phaser)**
+  - Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 41k+
+- **[preactjs/preact](https://github.com/preactjs/preact)**
+  - ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 39k+
+- **[impress/impress.js](https://github.com/impress/impress.js)**
+  - It's a presentation framework based on the power of CSS3 transforms and transitions in modern browsers and inspired by the idea behind prezi.com.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 38k+
+- **[alvarotrigo/fullPage.js](https://github.com/alvarotrigo/fullPage.js)**
+  - fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 35k+
+- **[sahat/hackathon-starter](https://github.com/sahat/hackathon-starter)**
+  - A boilerplate for Node.js web applications
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 35k+
+- **[zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)**
+  - Create beautiful slides on the web using a coding agent's frontend skills
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 34k+
+- **[pcottle/learnGitBranching](https://github.com/pcottle/learnGitBranching)**
+  - An interactive git visualization and tutorial. Aspiring students of git can use this app to educate and challenge themselves towards mastery of git!
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 34k+
+- **[decolua/9router](https://github.com/decolua/9router)**
+  - Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 33k+
+- **[airbnb/lottie-web](https://github.com/airbnb/lottie-web)**
+  - Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 33k+
+- **[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)**
+  - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 28k+
+- **[balderdashy/sails](https://github.com/balderdashy/sails)**
+  - Realtime MVC Framework for Node.js
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 22k+
+- **[hyperapp/hyperapp](https://github.com/hyperapp/hyperapp)**
+  - 1kB-ish JavaScript framework for building hypertext applications
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 19k+
+- **[liabru/matter-js](https://github.com/liabru/matter-js)**
+  - a 2D rigid body physics engine for the web ▲● ■
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 18k+
+- **[ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)**
+  - ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 16k+
+- **[remarkjs/react-markdown](https://github.com/remarkjs/react-markdown)**
+  - Markdown component for React
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 15k+
+- **[jasmine/jasmine](https://github.com/jasmine/jasmine)**
+  - Simple JavaScript testing framework for browsers and node.js
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 15k+
+- **[josdejong/mathjs](https://github.com/josdejong/mathjs)**
+  - An extensive math library for JavaScript and Node.js
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 15k+
+- **[nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)**
+  - Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 11k+
+- **[Netflix/falcor](https://github.com/Netflix/falcor)**
+  - A JavaScript library for efficient data fetching
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 10k+
+- **[webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop)**
+  - ❤️ Streaming torrent app for Mac, Windows, and Linux
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 10k+
+- **[grpc/grpc-web](https://github.com/grpc/grpc-web)**
+  - gRPC for Web Clients
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 9k+
+- **[humanwhocodes/computer-science-in-javascript](https://github.com/humanwhocodes/computer-science-in-javascript)**
+  - Collection of classic computer science paradigms, algorithms, and approaches written in JavaScript.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 9k+
+- **[shaka-project/shaka-player](https://github.com/shaka-project/shaka-player)**
+  - JavaScript player library / DASH & HLS client / MSE-EME player
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 8k+
+- **[SVG-Edit/svgedit](https://github.com/SVG-Edit/svgedit)**
+  - Powerful SVG-Editor for your browser
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 7k+
+- **[PrismarineJS/mineflayer](https://github.com/PrismarineJS/mineflayer)**
+  - Create Minecraft bots with a powerful, stable, and high level JavaScript API.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 7k+
+- **[sverweij/dependency-cruiser](https://github.com/sverweij/dependency-cruiser)**
+  - Validate and visualize dependencies. Your rules. JavaScript, TypeScript, CoffeeScript. ES6, CommonJS, AMD.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 7k+
+- **[dbgate/dbgate](https://github.com/dbgate/dbgate)**
+  - Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 7k+
+- **[OtavioGallego/curso-golang](https://github.com/OtavioGallego/curso-golang)**
+  - Módulos 1 e 2 do Curso de Golang
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 100+
+
+## Python
+
+- **[Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)**
+  - Livro online de Python voltado à automação de tarefas do dia a dia.
+  - Tipo: Livro online | Acesso: Gratuito | Licença: CC BY-NC-SA 3.0
+  - Fonte: Al Sweigart
+- **[The Python Tutorial](https://docs.python.org/pt-br/3/tutorial/)**
+  - Tutorial oficial introdutório da linguagem Python, em português.
+  - Tipo: Tutorial oficial | Acesso: Gratuito | Licença: Consulte os termos oficiais
+  - Fonte: Python.org
+- **[Think Python (2ª edição)](https://greenteapress.com/wp/think-python-2e/)**
+  - Introdução à programação e a Python, com foco em pensamento computacional.
+  - Tipo: Livro online | Acesso: Gratuito | Licença: Consulte os termos do livro
+  - Fonte: Green Tea Press
+- **[public-apis/public-apis](https://github.com/public-apis/public-apis)**
+  - A collective list of free APIs
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 505k+
+- **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)**
+  - Curated list of project-based tutorials
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 291k+
+- **[fastapi/fastapi](https://github.com/fastapi/fastapi)**
+  - FastAPI framework, high performance, easy to learn, fast to code, ready for production
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 105k+
+- **[PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)**
+  - Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 94k+
+- **[django/django](https://github.com/django/django)**
+  - The Web framework for perfectionists with deadlines.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: BSD-3-Clause
+  - Fonte: GitHub
+  - Estrelas no GitHub: 90k+
+- **[shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)**
+  - Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 81k+
+- **[hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory)**
+  - Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 76k+
+- **[apache/superset](https://github.com/apache/superset)**
+  - Apache Superset is a Data Visualization and Data Exploration Platform
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 75k+
+- **[FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)**
+  - 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 71k+
+- **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)**
+  - Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 61k+
+- **[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)**
+  - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigra…
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 60k+
+- **[lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus)**
+  - Focus on prompting and generating
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 54k+
+- **[run-llama/llama\_index](https://github.com/run-llama/llama_index)**
+  - LlamaIndex is the document processing platform for AI
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 53k+
+- **[charlax/professional-programming](https://github.com/charlax/professional-programming)**
+  - A collection of learning resources for curious software engineers
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 51k+
+- **[microsoft/qlib](https://github.com/microsoft/qlib)**
+  - Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://githu…
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 51k+
+- **[Aider-AI/aider](https://github.com/Aider-AI/aider)**
+  - aider is AI pair programming in your terminal
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 50k+
+- **[luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)**
+  - A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 48k+
+- **[apache/airflow](https://github.com/apache/airflow)**
+  - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 47k+
+- **[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI)**
+  - Making large AI models cheaper, faster and more accessible
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 41k+
+- **[ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)**
+  - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail,…
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 41k+
+- **[HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)**
+  - \[EMNLP2025\] LightRAG: Simple and Fast Retrieval-Augmented Generation
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 41k+
+- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)**
+  - "Vibe-Trading: Your Personal Trading Agent"
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 40k+
+- **[mouredev/Hello-Python](https://github.com/mouredev/Hello-Python)**
+  - Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA...
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 38k+
+- **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)**
+  - 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains ·…
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 37k+
+- **[jax-ml/jax](https://github.com/jax-ml/jax)**
+  - Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 36k+
+- **[hankcs/HanLP](https://github.com/hankcs/HanLP)**
+  - Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 36k+
+- **[dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io)**
+  - Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 36k+
+- **[OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)**
+  - ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 34k+
+- **[explosion/spaCy](https://github.com/explosion/spaCy)**
+  - 💫 Industrial-strength Natural Language Processing (NLP) in Python
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 34k+
+- **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)**
+  - 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercia…
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 31k+
+- **[assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher)**
+  - An autonomous agent that conducts deep research on any data using any LLM providers
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 31k+
+- **[huggingface/smolagents](https://github.com/huggingface/smolagents)**
+  - 🤗 smolagents: a barebones library for agents that think in code.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 30k+
+- **[Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world)**
+  - Simulation platform for general-purpose robotics & embodied AI learning.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 30k+
+- **[python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)**
+  - We have made you a wrapper you can't refuse
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 29k+
+- **[arthurspk/guiadevbrasil](https://github.com/arthurspk/guiadevbrasil)**
+  - Um guia extenso de informações com um vasto conteúdo de várias áreas para ajudar, agregar conhecimento e retirar dúvidas, nesse guia você encontrará tudo que necessário para qualquer carreira relacionada a tecnologia.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 15k+
+- **[arthurspk/guiadofrontend](https://github.com/arthurspk/guiadofrontend)**
+  - Guia de Front-end: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 2k+
+- **[osintbrazuca/osint-brazuca](https://github.com/osintbrazuca/osint-brazuca)**
+  - Repositório criado com intuito de reunir informações, fontes(websites/portais) e tricks de OSINT dentro do contexto Brasil.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 2k+
+- **[lucasgomide/videos-pt.br-tecnologia](https://github.com/lucasgomide/videos-pt.br-tecnologia)**
+  - Repositório de canais no Youtube BR sobre desenvolvimento
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 2k+
+- **[arthurspk/guiadecybersecurity](https://github.com/arthurspk/guiadecybersecurity)**
+  - Guia de Cyber Security: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 2k+
+- **[arthurspk/guiadobackend](https://github.com/arthurspk/guiadobackend)**
+  - Guia de Back-end: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 2k+
+- **[Universidade-Livre/matematica](https://github.com/Universidade-Livre/matematica)**
+  - 🧮 Um caminho para a educação autodidata em Matemática!
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 1k+
+- **[DesignLiquido/delegua](https://github.com/DesignLiquido/delegua)**
+  - Linguagem de programação 100% em português baseada em TypeScript, independente de sistema operacional e dispositivo, e suporte a múltiplos dialetos.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 400+
+- **[vaamonde/infra-cisco](https://github.com/vaamonde/infra-cisco)**
+  - NOVO PROJETO - Curso GRÁTIS de Infraestrutura de Redes Cisco utilizando o Cisco Packet Tracer, VSCode, Git e Github
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 200+
+- **[AcademiaSD/AcademiaSD\_LoRAlab-TrainerStudio](https://github.com/AcademiaSD/AcademiaSD_LoRAlab-TrainerStudio)**
+  - Train LoRAs for Qwen-Image 2.1, FLUX.2 Klein 9B, FLUX.3 Image Klein, Krea 2, Z-Image, MOSS-Image, ERNIE-Image, Ideogram 4, Anima, SDXL (Pony, Illustrious, NoobAI), LTX 2.3, MiniMax-H3, and more on NVIDIA GPUs from 4–8 GB VRAM. One install, one launcher, NF4 models. Windows, Linux and RunPod.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 100+
+- **[joaopauloaramuni/projeto-de-software](https://github.com/joaopauloaramuni/projeto-de-software)**
+  - Repo Projeto de Software
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 100+
+- **[IonicaBizau/made-in-brazil](https://github.com/IonicaBizau/made-in-brazil)**
+  - 🇧🇷 A list of neat projects made in Brazil.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 100+
+- **[joaopauloaramuni/laboratorio-de-desenvolvimento-de-software](https://github.com/joaopauloaramuni/laboratorio-de-desenvolvimento-de-software)**
+  - Repo Laboratório de Desenvolvimento de Software
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 100+
+- **[vaamonde/python3](https://github.com/vaamonde/python3)**
+  - :large\_blue\_circle: Curso GRÁTIS de Python 3 Essentials no GNU/Linux e VSCode (Visual Studio Code) para DevOps e Infraestrutura
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 90+
+- **[arthurspk/guiadofullstack](https://github.com/arthurspk/guiadofullstack)**
+  - Guia de Full-stack: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 70+
+- **[arthurspk/guiapessoal](https://github.com/arthurspk/guiapessoal)**
+  - Diário público de estudos de Arthur Coutinho (@arthurspk): anotações, trilhas e recursos, dentro da rede Guia Dev Brasil.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 70+
+- **[arthurspk/guiadejavascript](https://github.com/arthurspk/guiadejavascript)**
+  - Guia de JavaScript: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 60+
+- **[arthurspk/guiadepython](https://github.com/arthurspk/guiadepython)**
+  - Guia de Python: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 60+
+- **[arthurspk/guiadebancodedados](https://github.com/arthurspk/guiadebancodedados)**
+  - Guia de Banco de Dados: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 50+
+- **[arthurspk/guiaderedes](https://github.com/arthurspk/guiaderedes)**
+  - Guia de Redes: trilhas, cursos, livros, canais, ferramentas e comunidades para você entrar e evoluir na área.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 50+
+
+## SQL e bancos de dados
+
 - **[SQLBolt](https://sqlbolt.com/)**
   - Lições interativas para aprender SQL.
   - Tipo: Tutorial / exercícios | Acesso: Gratuito para estudar | Licença: Consulte os termos do site
   - Fonte: SQLBolt
-- **[vsouza/awesome-ios](https://github.com/vsouza/awesome-ios)**
-  - A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects
+- **[SQLZoo](https://sqlzoo.net/)**
+  - Tutoriais e exercícios interativos de SQL.
+  - Tipo: Tutorial / exercícios | Acesso: Gratuito | Licença: Consulte os termos do site
+  - Fonte: SQLZoo
+- **[Use The Index, Luke](https://use-the-index-luke.com/)**
+  - Guia sobre indexação e desempenho de consultas em bancos de dados SQL.
+  - Tipo: Guia online | Acesso: Gratuito para estudar | Licença: Consulte os termos do site
+  - Fonte: Markus Winand
+- **[freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)**
+  - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: BSD-3-Clause
+  - Fonte: GitHub
+  - Estrelas no GitHub: 460k+
+- **[mlabonne/llm-course](https://github.com/mlabonne/llm-course)**
+  - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 85k+
+- **[charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea)**
+  - A powerful little TUI framework 🏗
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 54303
-- **[vuejs/awesome-vue](https://github.com/vuejs/awesome-vue)**
-  - 🎉 A curated list of awesome things related to Vue.js
+  - Estrelas no GitHub: 46k+
+- **[patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub)**
+  - In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
-  - GitHub stars: 73423
+  - Estrelas no GitHub: 42k+
+- **[marimo-team/marimo](https://github.com/marimo-team/marimo)**
+  - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 23k+
 
 ---
 
