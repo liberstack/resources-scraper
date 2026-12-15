@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15 20:31 UTC",
-  "total": 42,
+  "generated_at": "2026-12-15 20:38 UTC",
+  "total": 69,
   "resources": [
     {
       "title": "Algorithms (Jeff Erickson)",
@@ -27,16 +27,52 @@
       "stars_min": null
     },
     {
-      "title": "rmcmillan34/algorithmic-trading-learning-roadmap",
-      "url": "https://github.com/rmcmillan34/algorithmic-trading-learning-roadmap",
+      "title": "sPredictorX1708/Ultimate-Java-Resources",
+      "url": "https://github.com/sPredictorX1708/Ultimate-Java-Resources",
       "category": "Algoritmos e estruturas de dados",
-      "description": "A comprehensive learning roadmap for mastering the core disciplines necessary for successful sole algorithmic trading. This repository serves as a structured template, guiding users through essential topics in software engineering, data science, machine learning, and finance. It combines certificat…",
+      "description": "Java programming. All in one Java Resource for learning. Updated every day and up to date. All Algorithms and DS along with Development in Java. Beginner to Advanced. Join the Discord link.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 200
+      "stars_min": 300
+    },
+    {
+      "title": "polarours/Cppuccino",
+      "url": "https://github.com/polarours/Cppuccino",
+      "category": "Algoritmos e estruturas de dados",
+      "description": "Cppuccino is a compact C++ tutorial and reference repository covering modern C++ features, value categories, references, and move semantics. Includes hands-on examples and clear explanations for real-world development.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 100
+    },
+    {
+      "title": "TheAlgorithms/Fortran",
+      "url": "https://github.com/TheAlgorithms/Fortran",
+      "category": "Algoritmos e estruturas de dados",
+      "description": "All Algorithms implemented in Fortran. Making Fortran Great Again!",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 100
+    },
+    {
+      "title": "The-Missing-UMCS/UM-WIA1002",
+      "url": "https://github.com/The-Missing-UMCS/UM-WIA1002",
+      "category": "Algoritmos e estruturas de dados",
+      "description": "🌱For University Malaya (UM), Course Code WIA1002 (Data Structure). Include notes, questions, source code and explanation for Tutorials/ Labs (UM-WIA1002).",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 70
     },
     {
       "title": "Curso em Vídeo",
@@ -99,18 +135,6 @@
       "stars_min": null
     },
     {
-      "title": "mouredev/Hello-Python",
-      "url": "https://github.com/mouredev/Hello-Python",
-      "category": "Em português",
-      "description": "Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA...",
-      "kind": "Repositório / material didático",
-      "access": "Gratuito",
-      "license": "Apache-2.0",
-      "source": "GitHub",
-      "origin": "github",
-      "stars_min": 38000
-    },
-    {
       "title": "gustavoguanabara/html-css",
       "url": "https://github.com/gustavoguanabara/html-css",
       "category": "Em português",
@@ -121,30 +145,6 @@
       "source": "GitHub",
       "origin": "github",
       "stars_min": 16000
-    },
-    {
-      "title": "mouredev/hello-javascript",
-      "url": "https://github.com/mouredev/hello-javascript",
-      "category": "Em português",
-      "description": "Curso para aprender el lenguaje de programación JavaScript desde cero y para principiantes. +120 lecciones, 14 horas en vídeo y 220 ejercicios.",
-      "kind": "Repositório / material didático",
-      "access": "Gratuito",
-      "license": "Apache-2.0",
-      "source": "GitHub",
-      "origin": "github",
-      "stars_min": 8000
-    },
-    {
-      "title": "mouredev/python-web",
-      "url": "https://github.com/mouredev/python-web",
-      "category": "Em português",
-      "description": "Curso para aprender desarrollo frontend Web con Python puro desde cero. Elaborado durante las emisiones en directo desde Twitch de MoureDev.",
-      "kind": "Repositório / material didático",
-      "access": "Gratuito",
-      "license": "Apache-2.0",
-      "source": "GitHub",
-      "origin": "github",
-      "stars_min": 4000
     },
     {
       "title": "arthurspk/guiadejavascript",
@@ -243,40 +243,28 @@
       "stars_min": null
     },
     {
-      "title": "twtrubiks/Git-Tutorials",
-      "url": "https://github.com/twtrubiks/Git-Tutorials",
+      "title": "spaciousejar/learn-git-with-me",
+      "url": "https://github.com/spaciousejar/learn-git-with-me",
       "category": "Git e ferramentas",
-      "description": "Git-Tutorials GIT基本使用教學 :memo:",
+      "description": "A free and open-source platform to learn Git and GitHub. It is designed to be simple and easy to understand for beginners.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 1000
+      "stars_min": 200
     },
     {
-      "title": "lammpstutorials/lammpstutorials.github.io",
-      "url": "https://github.com/lammpstutorials/lammpstutorials.github.io",
+      "title": "codersanjeev/learn-git",
+      "url": "https://github.com/codersanjeev/learn-git",
       "category": "Git e ferramentas",
-      "description": "LAMMPS tutorials for both beginners and advanced users",
+      "description": "Learn Git & GitHub | Beginner-friendly guide to contributing to open source projects | Step-by-step Git commands and best practices",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
-      "license": "CC-BY-4.0",
+      "license": "MIT",
       "source": "GitHub",
       "origin": "github",
       "stars_min": 100
-    },
-    {
-      "title": "boralyl/github-custom-component-tutorial",
-      "url": "https://github.com/boralyl/github-custom-component-tutorial",
-      "category": "Git e ferramentas",
-      "description": "A tutorial for creating a custom component for Home Assistant using GitHub's API.",
-      "kind": "Repositório / material didático",
-      "access": "Gratuito",
-      "license": "MIT",
-      "source": "GitHub",
-      "origin": "github",
-      "stars_min": 80
     },
     {
       "title": "HyunCafe/contribute-practice",
@@ -289,6 +277,18 @@
       "source": "GitHub",
       "origin": "github",
       "stars_min": 60
+    },
+    {
+      "title": "P-r-e-m-i-u-m/open-source-starter-lab",
+      "url": "https://github.com/P-r-e-m-i-u-m/open-source-starter-lab",
+      "category": "Git e ferramentas",
+      "description": "Beginner-friendly open-source lab with good first issues for Git, GitHub, PRs, CI, TypeScript CLI, and maintainer practice.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 50
     },
     {
       "title": "CSS Grid Garden",
@@ -327,6 +327,18 @@
       "stars_min": null
     },
     {
+      "title": "thomaspark/gridgarden",
+      "url": "https://github.com/thomaspark/gridgarden",
+      "category": "HTML e CSS",
+      "description": "A game for learning CSS grid layout 🥕",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 3000
+    },
+    {
       "title": "jgthms/marksheet",
       "url": "https://github.com/jgthms/marksheet",
       "category": "HTML e CSS",
@@ -337,6 +349,18 @@
       "source": "GitHub",
       "origin": "github",
       "stars_min": 1000
+    },
+    {
+      "title": "eduardofierropro/Reset-CSS",
+      "url": "https://github.com/eduardofierropro/Reset-CSS",
+      "category": "HTML e CSS",
+      "description": "Código del Reset que uso a nivel profesional explicado línea a línea en Youtube",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 200
     },
     {
       "title": "Eloquent JavaScript",
@@ -363,22 +387,154 @@
       "stars_min": null
     },
     {
-      "title": "pubkey/eth-crypto",
-      "url": "https://github.com/pubkey/eth-crypto",
+      "title": "tyroprogrammer/learn-react-app",
+      "url": "https://github.com/tyroprogrammer/learn-react-app",
       "category": "JavaScript",
-      "description": "Cryptographic javascript-functions for ethereum and tutorials to use them with web3js and solidity",
+      "description": "Application that will help you learn React fundamentals. Install this application locally - there's tutorial, code snippets and exercises. The main objective of this project is to help you get off the ground with React!",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 900
+      "stars_min": 3000
     },
     {
-      "title": "satsie/trybitcoin",
-      "url": "https://github.com/satsie/trybitcoin",
+      "title": "Syknapse/Contribute-To-This-Project",
+      "url": "https://github.com/Syknapse/Contribute-To-This-Project",
       "category": "JavaScript",
-      "description": "An interactive Bitcoin tutorial for orange-pilled beginners. Illustrates technical Bitcoin concepts using JavaScript and some Bitcoin Core RPC commands. Programming experience is helpful, but not required.",
+      "description": "This project is waiting for your contribution. If you have never contributed code on GitHub before, this is the project to get you started.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 2000
+    },
+    {
+      "title": "stackblitz/tutorialkit",
+      "url": "https://github.com/stackblitz/tutorialkit",
+      "category": "JavaScript",
+      "description": "TutorialKit by StackBlitz - Create interactive tutorials powered by the WebContainer API",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 700
+    },
+    {
+      "title": "egaga/openvim",
+      "url": "https://github.com/egaga/openvim",
+      "category": "JavaScript",
+      "description": "Interactive tutorial for Vim.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 600
+    },
+    {
+      "title": "dwyl/learn-redux",
+      "url": "https://github.com/dwyl/learn-redux",
+      "category": "JavaScript",
+      "description": ":boom: Comprehensive Notes for Learning (how to use) Redux to manage state in your Web/Mobile (React.js) Apps.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "GPL-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 400
+    },
+    {
+      "title": "lmammino/judo-heroes",
+      "url": "https://github.com/lmammino/judo-heroes",
+      "category": "JavaScript",
+      "description": "A React application to showcase rendering with Universal JavaScript",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 300
+    },
+    {
+      "title": "mongodb-developer/nodejs-quickstart",
+      "url": "https://github.com/mongodb-developer/nodejs-quickstart",
+      "category": "JavaScript",
+      "description": "This repository contains code samples for the Node.js Quick Start blog post series",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "Apache-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 300
+    },
+    {
+      "title": "sgratzl/d3tutorial",
+      "url": "https://github.com/sgratzl/d3tutorial",
+      "category": "JavaScript",
+      "description": "📊📈 A D3 v7 tutorial - interactive bar chart and multiple coordinated views (MCV)",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "BSD-3-Clause",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 200
+    },
+    {
+      "title": "Novout/vue4noobs",
+      "url": "https://github.com/Novout/vue4noobs",
+      "category": "JavaScript",
+      "description": ":green_book: Tutorial Vue 2~3 in Brazilian Portuguese",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 200
+    },
+    {
+      "title": "mateuszsokola/2048-in-react",
+      "url": "https://github.com/mateuszsokola/2048-in-react",
+      "category": "JavaScript",
+      "description": ":joystick: 2048 game in Next.js with awesome animations!",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 200
+    },
+    {
+      "title": "jadjoubran/codetogo.io",
+      "url": "https://github.com/jadjoubran/codetogo.io",
+      "category": "JavaScript",
+      "description": "🚀 JavaScript code to go - Find updated snippets for common JavaScript use cases",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 200
+    },
+    {
+      "title": "naveen-kumawat/Flower",
+      "url": "https://github.com/naveen-kumawat/Flower",
+      "category": "JavaScript",
+      "description": "Develop Beautiful Flowers Using only HTML, CSS and JS",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 100
+    },
+    {
+      "title": "agnilondapakou/helloWorld",
+      "url": "https://github.com/agnilondapakou/helloWorld",
+      "category": "JavaScript",
+      "description": "Hello world is an Open Source project for programming beginners. It consists in providing a program that returns the “Hello World” message in the programming language you know.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
@@ -423,52 +579,172 @@
       "stars_min": null
     },
     {
-      "title": "mytechnotalent/Python-For-Kids",
-      "url": "https://github.com/mytechnotalent/Python-For-Kids",
+      "title": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
       "category": "Python",
-      "description": "A FREE comprehensive online Python development tutorial FOR KIDS utilizing an official BBC micro:bit Development Board going step-by-step into the world of Python for microcontrollers.",
+      "description": "Curated list of project-based tutorials",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 291000
+    },
+    {
+      "title": "recommenders-team/recommenders",
+      "url": "https://github.com/recommenders-team/recommenders",
+      "category": "Python",
+      "description": "Best Practices on Recommendation Systems",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 22000
+    },
+    {
+      "title": "dabeaz-course/practical-python",
+      "url": "https://github.com/dabeaz-course/practical-python",
+      "category": "Python",
+      "description": "Practical Python Programming (course by @dabeaz)",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "CC-BY-SA-4.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 10000
+    },
+    {
+      "title": "catboost/catboost",
+      "url": "https://github.com/catboost/catboost",
+      "category": "Python",
+      "description": "A fast, scalable, high performance Gradient Boosting on Decision Trees library, used for ranking, classification, regression and other machine learning tasks for Python, R, Java, C++. Supports computation on CPU and GPU.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "Apache-2.0",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 800
+      "stars_min": 9000
     },
     {
-      "title": "felipenmartins/Robotics-Simulation-Labs",
-      "url": "https://github.com/felipenmartins/Robotics-Simulation-Labs",
+      "title": "microsoft/Mastering-GitHub-Copilot-for-Paired-Programming",
+      "url": "https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming",
       "category": "Python",
-      "description": "Set of tutorials to practice robotics concepts with Webots and Python",
+      "description": "A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 100
+      "stars_min": 8000
     },
     {
-      "title": "hackersandslackers/paramiko-tutorial",
-      "url": "https://github.com/hackersandslackers/paramiko-tutorial",
+      "title": "raiyanyahya/how-to-train-your-gpt",
+      "url": "https://github.com/raiyanyahya/how-to-train-your-gpt",
       "category": "Python",
-      "description": "📡🐍 SSH & SCP in Python with Paramiko",
+      "description": "Build a modern LLM from scratch. Every line commented. Explained like we are five.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
-      "stars_min": 100
+      "stars_min": 4000
     },
     {
-      "title": "ncorbuk/Python-Keylogger",
-      "url": "https://github.com/ncorbuk/Python-Keylogger",
+      "title": "neuropsychology/NeuroKit",
+      "url": "https://github.com/neuropsychology/NeuroKit",
       "category": "Python",
-      "description": "Python Tutorial - || Advanced Keylogger || Code Walk-through || Hacking/Info-Sec ||",
+      "description": "NeuroKit2: The Python Toolbox for Neurophysiological Signal Processing",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 2000
+    },
+    {
+      "title": "talkpython/100daysofcode-with-python-course",
+      "url": "https://github.com/talkpython/100daysofcode-with-python-course",
+      "category": "Python",
+      "description": "Course materials and handouts for #100DaysOfCode in Python course",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 2000
+    },
+    {
+      "title": "wsvincent/djangoforbeginners",
+      "url": "https://github.com/wsvincent/djangoforbeginners",
+      "category": "Python",
+      "description": "Source code for Django For Beginners, Fifth Edition.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 1000
+    },
+    {
+      "title": "hukenovs/dsp-theory",
+      "url": "https://github.com/hukenovs/dsp-theory",
+      "category": "Python",
+      "description": "Theory of digital signal processing (DSP): signals, filtration (IIR, FIR, CIC, MAF), transforms (FFT, DFT, Hilbert, Z-transform) etc.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "GPL-3.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 1000
+    },
+    {
+      "title": "ericmjl/Network-Analysis-Made-Simple",
+      "url": "https://github.com/ericmjl/Network-Analysis-Made-Simple",
+      "category": "Python",
+      "description": "An introduction to network analysis and applied graph theory using Python and NetworkX",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 1000
+    },
+    {
+      "title": "spiside/pdb-tutorial",
+      "url": "https://github.com/spiside/pdb-tutorial",
+      "category": "Python",
+      "description": "A simple tutorial about effectively using pdb",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 900
+    },
+    {
+      "title": "macloo/python-adv-web-apps",
+      "url": "https://github.com/macloo/python-adv-web-apps",
+      "category": "Python",
+      "description": "Updated python-beginners docs and examples",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
       "source": "GitHub",
       "origin": "github",
       "stars_min": 90
+    },
+    {
+      "title": "thejesh23/first-python-contribution",
+      "url": "https://github.com/thejesh23/first-python-contribution",
+      "category": "Python",
+      "description": "Free video course: from never having opened a pull request to a merged contribution to a real Python project. Start by adding your first commit here.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 60
     },
     {
       "title": "SQLBolt",
@@ -505,6 +781,54 @@
       "source": "Markus Winand",
       "origin": "curated",
       "stars_min": null
+    },
+    {
+      "title": "skyzh/vector-db-from-scratch",
+      "url": "https://github.com/skyzh/vector-db-from-scratch",
+      "category": "SQL e bancos de dados",
+      "description": "Learn vector search with Rust and DataFusion; the C++/BusTub track is deprecated.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "Apache-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 800
+    },
+    {
+      "title": "rstudio/learnr",
+      "url": "https://github.com/rstudio/learnr",
+      "category": "SQL e bancos de dados",
+      "description": "Interactive Tutorials with R Markdown",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "Apache-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 700
+    },
+    {
+      "title": "beNative/Concepts",
+      "url": "https://github.com/beNative/Concepts",
+      "category": "SQL e bancos de dados",
+      "description": "A collection of modules which demonstrate some programming concepts and Delphi libraries.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "Apache-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 70
+    },
+    {
+      "title": "professorjosedeassis/mysql",
+      "url": "https://github.com/professorjosedeassis/mysql",
+      "category": "SQL e bancos de dados",
+      "description": "MySQL tutorial - Aprenda a trabalhar com o banco de dados MySQL desenvolvendo projetos com foco no mercado de trabalho.",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "MIT",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 60
     }
   ]
 }
