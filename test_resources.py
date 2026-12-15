@@ -19,6 +19,7 @@ from main import (
     is_allowed_license,
     is_mostly_latin,
     load_config,
+    matches_any_term,
     normalize_url,
     passes_quality_filters,
     render_json,
@@ -355,6 +356,30 @@ class QualityFilterTests(unittest.TestCase):
         self.assertTrue(passes_quality_filters(
             make_repo(description="Guia de programação 🚀 para iniciantes"), self.config))
 
+    def test_rejects_chinese_mixed_description(self):
+        repo = make_repo(description="Git-Tutorials GIT基本使用教學 :memo:")
+        self.assertFalse(passes_quality_filters(repo, self.config))
+
+    def test_exclude_text_terms_match_whole_words_in_name_description_topics(self):
+        config = base_config(exclude_text_terms=["crypto", "keylogger", "desde cero"])
+        rejected = {
+            "no nome": make_repo("user/eth-crypto"),
+            "na descrição": make_repo(description="Python Tutorial - Advanced Keylogger"),
+            "marcador de espanhol": make_repo(description="Curso para aprender desde cero"),
+            "no tópico": make_repo(topics=["tutorial", "crypto"]),
+        }
+        for label, repo in rejected.items():
+            with self.subTest(label):
+                self.assertFalse(passes_quality_filters(repo, config))
+        self.assertTrue(passes_quality_filters(
+            make_repo(description="Introduction to cryptography for beginners"), config))
+
+    def test_matches_any_term_uses_word_boundaries(self):
+        self.assertTrue(matches_any_term("An Ethereum tutorial", ["ethereum"]))
+        self.assertTrue(matches_any_term("user/eth-crypto", ["crypto"]))
+        self.assertFalse(matches_any_term("applied cryptography", ["crypto"]))
+        self.assertFalse(matches_any_term("", ["crypto"]))
+
     def test_is_mostly_latin(self):
         self.assertTrue(is_mostly_latin("Curso de Programação em Python"))
         self.assertTrue(is_mostly_latin("🚀🔥"))
@@ -624,6 +649,16 @@ class ConfigTests(unittest.TestCase):
         for search in self.config["github_searches"]:
             if "max_results" in search:
                 self.assertTrue(isinstance(search["max_results"], int) and search["max_results"] > 0)
+
+    def test_searches_use_topic_qualifiers_or_name_description_scope(self):
+        for search in self.config["github_searches"]:
+            query = search["query"]
+            self.assertTrue("topic:" in query or "in:name,description" in query, query)
+
+    def test_exclude_text_terms_are_configured_and_lowercase(self):
+        terms = self.config.get("exclude_text_terms", [])
+        self.assertTrue(terms)
+        self.assertEqual(terms, [t.lower() for t in terms])
 
     def test_required_topics_are_configured(self):
         topics = self.config.get("required_topics", [])

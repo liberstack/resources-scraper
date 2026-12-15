@@ -135,7 +135,17 @@ def format_stars(count):
     return f"{floor // 1000}k+" if floor >= 1000 else f"{floor}+"
 
 
-def is_mostly_latin(text, max_non_latin_ratio=0.3):
+def matches_any_term(text, terms):
+    """Correspondência por palavra inteira ('crypto' não casa com 'cryptography')."""
+    haystack = str(text or "").lower()
+    for term in terms:
+        pattern = r"(?<![a-z0-9])" + re.escape(str(term).lower()) + r"(?![a-z0-9])"
+        if re.search(pattern, haystack):
+            return True
+    return False
+
+
+def is_mostly_latin(text, max_non_latin_ratio=0.15):
     """False para descrições majoritariamente em CJK, cirílico etc. Sem letras = aceita."""
     letters = [char for char in str(text or "") if char.isalpha()]
     if not letters:
@@ -156,6 +166,17 @@ def passes_quality_filters(repo, config, now=None):
         return False
     if not is_mostly_latin(repo.get("description")):
         return False
+
+    # Assuntos fora de escopo (cripto, trading, hacking) e marcadores de espanhol.
+    text_terms = config.get("exclude_text_terms", [])
+    if text_terms:
+        searchable = " ".join([
+            repo.get("full_name") or "",
+            repo.get("description") or "",
+            *(repo.get("topics") or []),
+        ])
+        if matches_any_term(searchable, text_terms):
+            return False
 
     # Exige ao menos um tópico educacional: separa material de estudo de frameworks e ferramentas.
     required = {str(topic).lower() for topic in config.get("required_topics", [])}

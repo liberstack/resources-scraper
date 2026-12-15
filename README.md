@@ -9,7 +9,7 @@ O projeto combina uma lista curada manualmente com buscas na API do GitHub por r
 - Catálogo curado de recursos gratuitos (documentação, cursos, livros online, exercícios).
 - Busca no GitHub por repositórios educacionais, em inglês e em português (categoria própria).
 - Filtro por licença aprovada (allowlist SPDX).
-- Filtros de qualidade: o repositório precisa ter ao menos um tópico educacional (`tutorial`, `course`, `curso`, `learn`...), descrição em alfabeto latino e atividade recente; são descartados arquivados, forks, sem descrição, com poucas estrelas e com nomes/tópicos de listas, dumps ou fora de escopo (`awesome`, `interview`, `agent`, `claude`, `free-programming-books`...).
+- Filtros de qualidade: o repositório precisa ter ao menos um tópico educacional (`tutorial`, `course`, `curso`, `learn`...), descrição em alfabeto latino (corte de 15% de caracteres não latinos) e atividade recente; são descartados arquivados, forks, sem descrição, com poucas estrelas e com nomes/tópicos de listas, dumps ou fora de escopo (`awesome`, `interview`, `agent`, `claude`, `free-programming-books`...) e com palavras de assuntos fora do foco ou de espanhol na descrição (`crypto`, `trading`, `keylogger`, `desde cero`...).
 - Limite de resultados por busca, para nenhuma categoria dominar o catálogo.
 - Deduplicação de URLs (ignora `http`/`https`, `www.`, barra final, fragmento e parâmetros `utm_*`).
 - Ordenação por categoria: curados primeiro (ordem alfabética), depois repositórios do GitHub por estrelas.
@@ -55,8 +55,8 @@ resources-scraper/
 ## Como a coleta funciona
 
 1. Carrega os recursos curados de `config.json`.
-2. Executa cada busca do GitHub com qualificadores no servidor (`archived:false`, `stars:>=N`, `pushed:>=data`).
-3. Filtra no código: licença na allowlist, tópico educacional (`required_topics`), descrição em alfabeto latino, não ser fork/arquivado, ser recente e não conter termos excluídos. Cada busca mantém só os primeiros resultados por estrelas (`github_max_per_search`, ou `max_results` na própria busca).
+2. Executa cada busca do GitHub com qualificadores no servidor (`topic:`, `archived:false`, `stars:>=N`, `pushed:>=data`). As buscas por assunto usam `topic:` (ex.: `topic:python topic:tutorial`), o que garante o tema e o tópico educacional; as buscas em português combinam texto e tópicos.
+3. Filtra no código: licença na allowlist, tópico educacional (`required_topics`), descrição em alfabeto latino, ausência de `exclude_text_terms`, não ser fork/arquivado, ser recente e não conter termos excluídos. Cada busca mantém só os primeiros resultados por estrelas (`github_max_per_search`, ou `max_results` na própria busca).
 4. Remove duplicados e ordena.
 5. Compara o resultado com `data/resources.md` e `data/resources.json` atuais, ignorando a data de geração. **Cada arquivo só é regravado se o conteúdo mudou**; sem mudanças, não há commit.
 
@@ -149,12 +149,15 @@ Tudo é controlado por `config.json`:
 | `max_days_since_push` | Idade máxima do último push. |
 | `min_github_resources` | Mínimo de repositórios aprovados; abaixo disso a coleta falha. |
 | `required_topics` | O repositório precisa ter pelo menos um destes tópicos (em minúsculas). Vazio desativa o filtro. |
-| `exclude_terms` | Termos que descartam repositórios pelo nome ou tópicos. |
+| `exclude_terms` | Termos (substring) que descartam repositórios pelo nome ou tópicos. |
+| `exclude_text_terms` | Palavras inteiras que descartam repositórios quando aparecem no nome, descrição ou tópicos. |
 | `allowed_spdx_licenses` | Licenças SPDX aprovadas. |
 | `curated_resources` | Recursos curados manualmente. |
 | `github_searches` | Consultas do GitHub (`query` e `category`). |
 
-As queries não fixam licença (o filtro de licença é feito exclusivamente pela allowlist) e buscam apenas em nome e descrição, não no README.
+Com ~16 buscas por execução, rodar localmente exige `GITHUB_TOKEN` (sem token o limite da API é de 10 buscas por minuto e a coleta aborta).
+
+As queries não fixam licença (o filtro de licença é feito exclusivamente pela allowlist) e, quando usam texto, buscam apenas em nome e descrição, não no README.
 
 Se a coleta falhar com "poucos repositórios passaram nos filtros", afrouxe `required_topics`, `min_stars` ou `min_github_resources`.
 
@@ -166,7 +169,7 @@ python -m unittest -v
 
 Os testes cobrem, sem usar a rede:
 
-- Filtro de licença e filtros de qualidade (tópicos obrigatórios, termos excluídos, idioma)
+- Filtro de licença e filtros de qualidade (tópicos obrigatórios, termos excluídos por palavra inteira, idioma)
 - Normalização e deduplicação de URLs, descarte de URLs inseguras
 - Ordenação e geração do Markdown (incluindo escape)
 - Retry/backoff (503, `Retry-After`, 403 simples, limite de espera, erros de conexão)

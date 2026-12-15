@@ -1,12 +1,12 @@
 {
   "request_timeout_seconds": 20,
-  "request_delay_seconds": 1,
+  "request_delay_seconds": 2,
   "max_retries": 3,
   "retry_backoff_seconds": 2,
   "max_retry_wait_seconds": 30,
   "check_curated_links": true,
   "github_per_page": 100,
-  "github_max_per_search": 15,
+  "github_max_per_search": 12,
   "min_stars": 50,
   "max_days_since_push": 730,
   "min_github_resources": 10,
@@ -52,6 +52,28 @@
     "aprender",
     "apostila",
     "estudos"
+  ],
+  "exclude_text_terms": [
+    "crypto",
+    "bitcoin",
+    "ethereum",
+    "blockchain",
+    "web3",
+    "trading",
+    "keylogger",
+    "hacking",
+    "hacker",
+    "malware",
+    "exploit",
+    "ransomware",
+    "robotics",
+    "home assistant",
+    "desde cero",
+    "principiantes",
+    "lecciones",
+    "ejercicios",
+    "desarrollo",
+    "lenguaje"
   ],
   "allowed_spdx_licenses": [
     "MIT",
@@ -312,27 +334,51 @@
   ],
   "github_searches": [
     {
-      "query": "python tutorial in:name,description language:Python",
+      "query": "topic:python topic:tutorial",
       "category": "Python"
     },
     {
-      "query": "javascript tutorial in:name,description language:JavaScript",
+      "query": "topic:python topic:beginners",
+      "category": "Python"
+    },
+    {
+      "query": "topic:javascript topic:tutorial",
       "category": "JavaScript"
     },
     {
-      "query": "html css tutorial in:name,description",
+      "query": "topic:javascript topic:beginners",
+      "category": "JavaScript"
+    },
+    {
+      "query": "topic:html topic:tutorial",
       "category": "HTML e CSS"
     },
     {
-      "query": "learn SQL tutorial in:name,description",
+      "query": "topic:css topic:tutorial",
+      "category": "HTML e CSS"
+    },
+    {
+      "query": "topic:sql topic:tutorial",
       "category": "SQL e bancos de dados"
     },
     {
-      "query": "algorithms data structures learn in:name,description",
+      "query": "topic:sql topic:beginners",
+      "category": "SQL e bancos de dados"
+    },
+    {
+      "query": "topic:algorithms topic:tutorial",
       "category": "Algoritmos e estruturas de dados"
     },
     {
-      "query": "git tutorial in:name,description",
+      "query": "topic:data-structures topic:tutorial",
+      "category": "Algoritmos e estruturas de dados"
+    },
+    {
+      "query": "topic:git topic:tutorial",
+      "category": "Git e ferramentas"
+    },
+    {
+      "query": "topic:git topic:beginners",
       "category": "Git e ferramentas"
     },
     {
@@ -347,6 +393,11 @@
     },
     {
       "query": "curso html css in:name,description",
+      "category": "Em português",
+      "max_results": 8
+    },
+    {
+      "query": "topic:curso topic:programacao",
       "category": "Em português",
       "max_results": 8
     }
