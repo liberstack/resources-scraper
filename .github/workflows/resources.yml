@@ -15,7 +15,7 @@ concurrency:
 jobs:
   collect-resources:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
@@ -33,15 +33,22 @@ jobs:
       - name: Run tests
         run: python -m unittest -v
 
+      # Termina com erro (sem alterar data/resources.md) se a coleta ficar incompleta.
       - name: Collect learning resources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python main.py
 
+      # main.py só regrava cada arquivo (md e json) quando o conteúdo muda; a data é ignorada na comparação.
       - name: Commit updated catalog
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/resources.md
-          git diff --cached --quiet || git commit -m "Update free programming resources"
+          git add data/resources.md data/resources.json
+          if git diff --cached --quiet; then
+            echo "Catálogo sem mudanças; nada a commitar."
+            exit 0
+          fi
+          git commit -m "Atualizar catálogo de recursos gratuitos"
+          git pull --rebase
           git push

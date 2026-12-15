@@ -1,6 +1,23 @@
 {
   "request_timeout_seconds": 20,
-  "github_per_page": 10,
+  "request_delay_seconds": 1,
+  "max_retries": 3,
+  "retry_backoff_seconds": 2,
+  "max_retry_wait_seconds": 30,
+  "check_curated_links": true,
+  "github_per_page": 50,
+  "min_stars": 50,
+  "max_days_since_push": 730,
+  "min_github_resources": 10,
+  "exclude_terms": [
+    "awesome",
+    "interview",
+    "leetcode",
+    "cheatsheet",
+    "cheat-sheet",
+    "dotfiles",
+    "-list"
+  ],
   "allowed_spdx_licenses": [
     "MIT",
     "Apache-2.0",
@@ -19,28 +36,18 @@
   "curated_resources": [
     {
       "title": "MDN Web Docs",
-      "url": "https://developer.mozilla.org/",
-      "category": "HTML, CSS e JavaScript",
-      "description": "Documentação e guias de aprendizagem para tecnologias da Web.",
+      "url": "https://developer.mozilla.org/pt-BR/",
+      "category": "Desenvolvimento web",
+      "description": "Documentação e guias de aprendizagem para tecnologias da Web (HTML, CSS e JavaScript).",
       "source": "MDN",
       "access": "Gratuito para estudar",
       "license": "Consulte a licença de cada conteúdo",
       "kind": "Documentação / tutorial"
     },
     {
-      "title": "The Python Tutorial",
-      "url": "https://docs.python.org/3/tutorial/",
-      "category": "Python",
-      "description": "Tutorial oficial introdutório da linguagem Python.",
-      "source": "Python.org",
-      "access": "Gratuito",
-      "license": "Consulte os termos oficiais",
-      "kind": "Tutorial oficial"
-    },
-    {
       "title": "freeCodeCamp",
       "url": "https://www.freecodecamp.org/learn/",
-      "category": "Desenvolvimento Web",
+      "category": "Desenvolvimento web",
       "description": "Currículos e exercícios gratuitos de programação e desenvolvimento web.",
       "source": "freeCodeCamp",
       "access": "Gratuito",
@@ -50,12 +57,62 @@
     {
       "title": "The Odin Project",
       "url": "https://www.theodinproject.com/",
-      "category": "Desenvolvimento Web",
+      "category": "Desenvolvimento web",
       "description": "Currículo gratuito e aberto para aprender desenvolvimento web.",
       "source": "The Odin Project",
       "access": "Gratuito",
       "license": "Consulte a licença do projeto e dos materiais externos",
       "kind": "Currículo / tutoriais"
+    },
+    {
+      "title": "roadmap.sh",
+      "url": "https://roadmap.sh/",
+      "category": "Desenvolvimento web",
+      "description": "Roteiros visuais de estudo para carreiras e tecnologias de desenvolvimento.",
+      "source": "roadmap.sh",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Roteiro de estudos"
+    },
+    {
+      "title": "Curso em Vídeo",
+      "url": "https://www.cursoemvideo.com/",
+      "category": "Desenvolvimento web",
+      "description": "Cursos gratuitos em português, incluindo Python, HTML, CSS e JavaScript.",
+      "source": "Curso em Vídeo",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Curso em vídeo"
+    },
+    {
+      "title": "web.dev Learn",
+      "url": "https://web.dev/learn",
+      "category": "HTML e CSS",
+      "description": "Cursos do Google sobre HTML, CSS, formulários, acessibilidade e desempenho.",
+      "source": "web.dev",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Curso / tutorial"
+    },
+    {
+      "title": "Flexbox Froggy",
+      "url": "https://flexboxfroggy.com/",
+      "category": "HTML e CSS",
+      "description": "Jogo interativo para praticar CSS Flexbox.",
+      "source": "Flexbox Froggy",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Exercícios interativos"
+    },
+    {
+      "title": "CSS Grid Garden",
+      "url": "https://cssgridgarden.com/",
+      "category": "HTML e CSS",
+      "description": "Jogo interativo para praticar CSS Grid.",
+      "source": "CSS Grid Garden",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Exercícios interativos"
     },
     {
       "title": "JavaScript.info",
@@ -68,6 +125,46 @@
       "kind": "Tutorial"
     },
     {
+      "title": "Eloquent JavaScript",
+      "url": "https://eloquentjavascript.net/",
+      "category": "JavaScript",
+      "description": "Livro online sobre JavaScript e programação, com exercícios.",
+      "source": "Marijn Haverbeke",
+      "access": "Gratuito",
+      "license": "CC BY-NC 3.0",
+      "kind": "Livro online"
+    },
+    {
+      "title": "The Python Tutorial",
+      "url": "https://docs.python.org/pt-br/3/tutorial/",
+      "category": "Python",
+      "description": "Tutorial oficial introdutório da linguagem Python, em português.",
+      "source": "Python.org",
+      "access": "Gratuito",
+      "license": "Consulte os termos oficiais",
+      "kind": "Tutorial oficial"
+    },
+    {
+      "title": "Automate the Boring Stuff with Python",
+      "url": "https://automatetheboringstuff.com/",
+      "category": "Python",
+      "description": "Livro online de Python voltado à automação de tarefas do dia a dia.",
+      "source": "Al Sweigart",
+      "access": "Gratuito",
+      "license": "CC BY-NC-SA 3.0",
+      "kind": "Livro online"
+    },
+    {
+      "title": "Think Python (2ª edição)",
+      "url": "https://greenteapress.com/wp/think-python-2e/",
+      "category": "Python",
+      "description": "Introdução à programação e a Python, com foco em pensamento computacional.",
+      "source": "Green Tea Press",
+      "access": "Gratuito",
+      "license": "Consulte os termos do livro",
+      "kind": "Livro online"
+    },
+    {
       "title": "SQLBolt",
       "url": "https://sqlbolt.com/",
       "category": "SQL e bancos de dados",
@@ -76,27 +173,135 @@
       "access": "Gratuito para estudar",
       "license": "Consulte os termos do site",
       "kind": "Tutorial / exercícios"
+    },
+    {
+      "title": "SQLZoo",
+      "url": "https://sqlzoo.net/",
+      "category": "SQL e bancos de dados",
+      "description": "Tutoriais e exercícios interativos de SQL.",
+      "source": "SQLZoo",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Tutorial / exercícios"
+    },
+    {
+      "title": "Use The Index, Luke",
+      "url": "https://use-the-index-luke.com/",
+      "category": "SQL e bancos de dados",
+      "description": "Guia sobre indexação e desempenho de consultas em bancos de dados SQL.",
+      "source": "Markus Winand",
+      "access": "Gratuito para estudar",
+      "license": "Consulte os termos do site",
+      "kind": "Guia online"
+    },
+    {
+      "title": "Algorithms (Jeff Erickson)",
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/",
+      "category": "Algoritmos e estruturas de dados",
+      "description": "Livro-texto aberto sobre algoritmos, com notas de aula e exercícios.",
+      "source": "Jeff Erickson",
+      "access": "Gratuito",
+      "license": "CC BY 4.0",
+      "kind": "Livro online"
+    },
+    {
+      "title": "VisuAlgo",
+      "url": "https://visualgo.net/",
+      "category": "Algoritmos e estruturas de dados",
+      "description": "Visualizações animadas de estruturas de dados e algoritmos.",
+      "source": "VisuAlgo",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Visualização interativa"
+    },
+    {
+      "title": "Pro Git (pt-BR)",
+      "url": "https://git-scm.com/book/pt-br/v2",
+      "category": "Git e ferramentas",
+      "description": "Livro oficial sobre Git, em português.",
+      "source": "git-scm.com",
+      "access": "Gratuito",
+      "license": "CC BY-NC-SA 3.0",
+      "kind": "Livro online"
+    },
+    {
+      "title": "Learn Git Branching",
+      "url": "https://learngitbranching.js.org/?locale=pt_BR",
+      "category": "Git e ferramentas",
+      "description": "Tutorial visual e interativo de branches e comandos do Git.",
+      "source": "Learn Git Branching",
+      "access": "Gratuito",
+      "license": "Consulte os termos do projeto",
+      "kind": "Exercícios interativos"
+    },
+    {
+      "title": "The Missing Semester of Your CS Education",
+      "url": "https://missing.csail.mit.edu/",
+      "category": "Git e ferramentas",
+      "description": "Curso do MIT sobre shell, editores, controle de versão e outras ferramentas do dia a dia.",
+      "source": "MIT",
+      "access": "Gratuito",
+      "license": "Consulte os termos do curso",
+      "kind": "Curso / notas de aula"
+    },
+    {
+      "title": "CS50x (Harvard)",
+      "url": "https://cs50.harvard.edu/x/",
+      "category": "Fundamentos de computação",
+      "description": "Curso introdutório de ciência da computação e programação de Harvard.",
+      "source": "Harvard / CS50",
+      "access": "Gratuito para estudar",
+      "license": "Consulte os termos do curso",
+      "kind": "Curso em vídeo"
+    },
+    {
+      "title": "Exercism",
+      "url": "https://exercism.org/",
+      "category": "Fundamentos de computação",
+      "description": "Exercícios de programação em dezenas de linguagens, com mentoria da comunidade.",
+      "source": "Exercism",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Exercícios"
+    },
+    {
+      "title": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "category": "Fundamentos de computação",
+      "description": "Introduções rápidas à sintaxe de diversas linguagens, em uma única página cada.",
+      "source": "Learn X in Y Minutes",
+      "access": "Gratuito",
+      "license": "Consulte os termos do site",
+      "kind": "Referência rápida"
     }
   ],
   "github_searches": [
     {
-      "query": "python tutorial in:name,description,readme language:Python license:mit",
+      "query": "python tutorial in:name,description,readme language:Python",
       "category": "Python"
     },
     {
-      "query": "javascript tutorial in:name,description,readme language:JavaScript license:mit",
+      "query": "python curso português in:name,description,readme",
+      "category": "Python"
+    },
+    {
+      "query": "javascript tutorial in:name,description,readme language:JavaScript",
       "category": "JavaScript"
     },
     {
-      "query": "html css tutorial in:name,description,readme license:mit",
+      "query": "javascript curso português in:name,description,readme",
+      "category": "JavaScript"
+    },
+    {
+      "query": "html css tutorial in:name,description,readme",
       "category": "HTML e CSS"
     },
     {
-      "query": "learn SQL tutorial in:name,description,readme license:mit",
+      "query": "learn SQL tutorial in:name,description,readme",
       "category": "SQL e bancos de dados"
     },
     {
-      "query": "algorithms data structures tutorial in:name,description,readme license:mit",
+      "query": "algorithms data structures tutorial in:name,description,readme",
       "category": "Algoritmos e estruturas de dados"
     }
   ]
