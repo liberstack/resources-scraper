@@ -7,9 +7,10 @@ O projeto combina uma lista curada manualmente com buscas na API do GitHub por r
 ## Funcionalidades
 
 - Catálogo curado de recursos gratuitos (documentação, cursos, livros online, exercícios).
-- Busca no GitHub por repositórios educacionais, em inglês e em português.
+- Busca no GitHub por repositórios educacionais, em inglês e em português (categoria própria).
 - Filtro por licença aprovada (allowlist SPDX).
-- Filtros de qualidade: sem arquivados, forks, repositórios sem descrição, inativos há muito tempo, com poucas estrelas ou com nomes/tópicos de listas e dumps (`awesome`, `interview` etc.).
+- Filtros de qualidade: o repositório precisa ter ao menos um tópico educacional (`tutorial`, `course`, `curso`, `learn`...), descrição em alfabeto latino e atividade recente; são descartados arquivados, forks, sem descrição, com poucas estrelas e com nomes/tópicos de listas, dumps ou fora de escopo (`awesome`, `interview`, `agent`, `claude`, `free-programming-books`...).
+- Limite de resultados por busca, para nenhuma categoria dominar o catálogo.
 - Deduplicação de URLs (ignora `http`/`https`, `www.`, barra final, fragmento e parâmetros `utm_*`).
 - Ordenação por categoria: curados primeiro (ordem alfabética), depois repositórios do GitHub por estrelas.
 - Escape de Markdown em títulos e descrições; URLs que não sejam `http(s)` são descartadas.
@@ -49,12 +50,13 @@ resources-scraper/
 - Desenvolvimento web
 - Git e ferramentas
 - Fundamentos de computação
+- Em português (repositórios do GitHub em português)
 
 ## Como a coleta funciona
 
 1. Carrega os recursos curados de `config.json`.
 2. Executa cada busca do GitHub com qualificadores no servidor (`archived:false`, `stars:>=N`, `pushed:>=data`).
-3. Filtra no código: licença na allowlist, não ser fork, ter descrição, ser recente e não conter termos excluídos.
+3. Filtra no código: licença na allowlist, tópico educacional (`required_topics`), descrição em alfabeto latino, não ser fork/arquivado, ser recente e não conter termos excluídos. Cada busca mantém só os primeiros resultados por estrelas (`github_max_per_search`, ou `max_results` na própria busca).
 4. Remove duplicados e ordena.
 5. Compara o resultado com `data/resources.md` e `data/resources.json` atuais, ignorando a data de geração. **Cada arquivo só é regravado se o conteúdo mudou**; sem mudanças, não há commit.
 
@@ -141,16 +143,20 @@ Tudo é controlado por `config.json`:
 | `retry_backoff_seconds` | Base do backoff exponencial. |
 | `max_retry_wait_seconds` | Espera máxima aceita antes de desistir. |
 | `check_curated_links` | Verifica links dos curados e imprime avisos (não altera o catálogo). |
-| `github_per_page` | Resultados por busca (máximo da API: 100). |
+| `github_per_page` | Resultados pedidos por busca antes dos filtros (máximo da API: 100). |
+| `github_max_per_search` | Máximo de repositórios mantidos por busca depois dos filtros. Cada busca pode sobrescrever com `max_results`. |
 | `min_stars` | Mínimo de estrelas. |
 | `max_days_since_push` | Idade máxima do último push. |
 | `min_github_resources` | Mínimo de repositórios aprovados; abaixo disso a coleta falha. |
+| `required_topics` | O repositório precisa ter pelo menos um destes tópicos (em minúsculas). Vazio desativa o filtro. |
 | `exclude_terms` | Termos que descartam repositórios pelo nome ou tópicos. |
 | `allowed_spdx_licenses` | Licenças SPDX aprovadas. |
 | `curated_resources` | Recursos curados manualmente. |
 | `github_searches` | Consultas do GitHub (`query` e `category`). |
 
-As queries não fixam licença: o filtro de licença é feito exclusivamente pela allowlist.
+As queries não fixam licença (o filtro de licença é feito exclusivamente pela allowlist) e buscam apenas em nome e descrição, não no README.
+
+Se a coleta falhar com "poucos repositórios passaram nos filtros", afrouxe `required_topics`, `min_stars` ou `min_github_resources`.
 
 ## Testes
 
@@ -160,11 +166,11 @@ python -m unittest -v
 
 Os testes cobrem, sem usar a rede:
 
-- Filtro de licença e filtros de qualidade
+- Filtro de licença e filtros de qualidade (tópicos obrigatórios, termos excluídos, idioma)
 - Normalização e deduplicação de URLs, descarte de URLs inseguras
 - Ordenação e geração do Markdown (incluindo escape)
 - Retry/backoff (503, `Retry-After`, 403 simples, limite de espera, erros de conexão)
-- Busca no GitHub e coleta completa com sessão simulada
+- Busca no GitHub e coleta completa com sessão simulada, incluindo limites por busca
 - Falha parcial de busca e rendimento suspeito abortando a coleta
 - Verificação de links
 - Saída JSON: estrutura, normalização, URLs inseguras, acentos e comparação sem a data

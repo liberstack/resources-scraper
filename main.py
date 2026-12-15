@@ -135,6 +135,15 @@ def format_stars(count):
     return f"{floor // 1000}k+" if floor >= 1000 else f"{floor}+"
 
 
+def is_mostly_latin(text, max_non_latin_ratio=0.3):
+    """False para descrições majoritariamente em CJK, cirílico etc. Sem letras = aceita."""
+    letters = [char for char in str(text or "") if char.isalpha()]
+    if not letters:
+        return True
+    non_latin = sum(1 for char in letters if ord(char) > 0x024F)
+    return non_latin / len(letters) <= max_non_latin_ratio
+
+
 def passes_quality_filters(repo, config, now=None):
     """Descarta arquivados, forks, sem descrição, antigos, poucos stars e listas/dumps."""
     now = now or datetime.now(timezone.utc)
@@ -145,6 +154,15 @@ def passes_quality_filters(repo, config, now=None):
         return False
     if not collapse_whitespace(repo.get("description")):
         return False
+    if not is_mostly_latin(repo.get("description")):
+        return False
+
+    # Exige ao menos um tópico educacional: separa material de estudo de frameworks e ferramentas.
+    required = {str(topic).lower() for topic in config.get("required_topics", [])}
+    if required:
+        topics = {str(topic).lower() for topic in (repo.get("topics") or [])}
+        if not required & topics:
+            return False
 
     haystack = " ".join(
         [repo.get("full_name") or "", *(repo.get("topics") or [])]
@@ -242,7 +260,7 @@ def build_query(query, config, now=None):
     return " ".join(parts)
 
 
-def search_github(query, category, config, session=None, sleep=time.sleep, now=None):
+def search_github(query, category, config, session=None, sleep=time.sleep, now=None, limit=None):
     """Descobre repositórios educacionais com licença aprovada e filtros de qualidade."""
     session = session or requests.Session()
     now = now or datetime.now(timezone.utc)
@@ -292,6 +310,10 @@ def search_github(query, category, config, session=None, sleep=time.sleep, now=N
             "stars": repo.get("stargazers_count", 0),
             "origin": "github",
         })
+
+    # A API já devolve por estrelas; o corte mantém os melhores e evita uma categoria dominar o catálogo.
+    if limit:
+        resources = resources[: int(limit)]
     return resources
 
 
@@ -311,6 +333,7 @@ def collect_resources(config, session=None, sleep=time.sleep):
             found = search_github(
                 search["query"], search["category"], config,
                 session=session, sleep=sleep,
+                limit=search.get("max_results", config.get("github_max_per_search")),
             )
         except requests.RequestException as error:
             errors.append(f"- busca '{search['query']}': {error}")

@@ -5,7 +5,8 @@
   "retry_backoff_seconds": 2,
   "max_retry_wait_seconds": 30,
   "check_curated_links": true,
-  "github_per_page": 50,
+  "github_per_page": 100,
+  "github_max_per_search": 15,
   "min_stars": 50,
   "max_days_since_push": 730,
   "min_github_resources": 10,
@@ -16,7 +17,41 @@
     "cheatsheet",
     "cheat-sheet",
     "dotfiles",
-    "-list"
+    "-list",
+    "free-programming-books",
+    "zh_cn",
+    "-zh",
+    "agent",
+    "claude",
+    "skills"
+  ],
+  "required_topics": [
+    "tutorial",
+    "tutorials",
+    "learn",
+    "learning",
+    "learn-to-code",
+    "course",
+    "courses",
+    "curso",
+    "cursos",
+    "tutoriais",
+    "beginners",
+    "beginner",
+    "for-beginners",
+    "education",
+    "educational",
+    "teaching",
+    "book",
+    "books",
+    "roadmap",
+    "study",
+    "studying",
+    "exercises",
+    "exercicios",
+    "aprender",
+    "apostila",
+    "estudos"
   ],
   "allowed_spdx_licenses": [
     "MIT",
@@ -277,32 +312,43 @@
   ],
   "github_searches": [
     {
-      "query": "python tutorial in:name,description,readme language:Python",
+      "query": "python tutorial in:name,description language:Python",
       "category": "Python"
     },
     {
-      "query": "python curso português in:name,description,readme",
-      "category": "Python"
-    },
-    {
-      "query": "javascript tutorial in:name,description,readme language:JavaScript",
+      "query": "javascript tutorial in:name,description language:JavaScript",
       "category": "JavaScript"
     },
     {
-      "query": "javascript curso português in:name,description,readme",
-      "category": "JavaScript"
-    },
-    {
-      "query": "html css tutorial in:name,description,readme",
+      "query": "html css tutorial in:name,description",
       "category": "HTML e CSS"
     },
     {
-      "query": "learn SQL tutorial in:name,description,readme",
+      "query": "learn SQL tutorial in:name,description",
       "category": "SQL e bancos de dados"
     },
     {
-      "query": "algorithms data structures tutorial in:name,description,readme",
+      "query": "algorithms data structures learn in:name,description",
       "category": "Algoritmos e estruturas de dados"
+    },
+    {
+      "query": "git tutorial in:name,description",
+      "category": "Git e ferramentas"
+    },
+    {
+      "query": "curso python in:name,description",
+      "category": "Em português",
+      "max_results": 8
+    },
+    {
+      "query": "curso javascript in:name,description",
+      "category": "Em português",
+      "max_results": 8
+    },
+    {
+      "query": "curso html css in:name,description",
+      "category": "Em português",
+      "max_results": 8
     }
   ]
 }

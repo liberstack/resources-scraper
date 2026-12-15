@@ -17,6 +17,7 @@ from main import (
     format_stars,
     get_with_retry,
     is_allowed_license,
+    is_mostly_latin,
     load_config,
     normalize_url,
     passes_quality_filters,
@@ -331,6 +332,35 @@ class QualityFilterTests(unittest.TestCase):
             with self.subTest(label):
                 self.assertFalse(passes_quality_filters(repo, self.config))
 
+    def test_required_topics_filter(self):
+        config = base_config(required_topics=["Tutorial", "curso"])
+        self.assertTrue(passes_quality_filters(make_repo(topics=["python", "TUTORIAL"]), config))
+        self.assertTrue(passes_quality_filters(make_repo(topics=["curso"]), config))
+        self.assertFalse(passes_quality_filters(make_repo(topics=["framework", "web"]), config))
+        self.assertFalse(passes_quality_filters(make_repo(topics=[]), config))
+
+    def test_required_topics_absent_means_no_requirement(self):
+        self.assertTrue(passes_quality_filters(make_repo(topics=[]), base_config()))
+
+    def test_new_exclude_terms(self):
+        config = base_config(exclude_terms=["free-programming-books", "-zh", "agent", "claude"])
+        for name in ("user/free-programming-books-zh_CN", "user/python-zh", "user/ai-agents",
+                     "user/claude-howto"):
+            with self.subTest(name):
+                self.assertFalse(passes_quality_filters(make_repo(name), config))
+
+    def test_rejects_non_latin_descriptions(self):
+        repo = make_repo(description="免费的计算机编程类中文书籍，欢迎投稿")
+        self.assertFalse(passes_quality_filters(repo, self.config))
+        self.assertTrue(passes_quality_filters(
+            make_repo(description="Guia de programação 🚀 para iniciantes"), self.config))
+
+    def test_is_mostly_latin(self):
+        self.assertTrue(is_mostly_latin("Curso de Programação em Python"))
+        self.assertTrue(is_mostly_latin("🚀🔥"))
+        self.assertTrue(is_mostly_latin(""))
+        self.assertFalse(is_mostly_latin("Привет мир, это учебник"))
+
     def test_build_query_adds_filters_and_no_license(self):
         query = build_query("python tutorial", self.config)
         self.assertIn("python tutorial", query)
@@ -406,6 +436,32 @@ class CollectionTests(unittest.TestCase):
         params = session.calls[0][1]["params"]
         self.assertIn("archived:false", params["q"])
         self.assertNotIn("license:", params["q"])
+
+    def test_search_limit_keeps_top_results_in_api_order(self):
+        items = [make_repo(f"user/r{i}", stars=1000 - i) for i in range(5)]
+        session = FakeSession([FakeResponse(200, {"items": items})])
+        result = search_github("x", "Python", base_config(), session=session, limit=2)
+        self.assertEqual([r["title"] for r in result], ["user/r0", "user/r1"])
+
+    def test_collect_applies_global_and_per_search_limits(self):
+        config = base_config(
+            github_max_per_search=2,
+            github_searches=[
+                {"query": "a", "category": "Python"},
+                {"query": "b", "category": "Em português", "max_results": 1},
+            ],
+        )
+        session = FakeSession([
+            FakeResponse(200, {"items": [make_repo(f"user/a{i}") for i in range(4)]}),
+            FakeResponse(200, {"items": [make_repo(f"user/b{i}") for i in range(4)]}),
+        ])
+        result = collect_resources(config, session=session, sleep=no_sleep)
+        by_category = {}
+        for item in result:
+            if item["origin"] == "github":
+                by_category.setdefault(item["category"], []).append(item["title"])
+        self.assertEqual(len(by_category["Python"]), 2)
+        self.assertEqual(len(by_category["Em português"]), 1)
 
     def test_collect_success_merges_curated_and_github(self):
         session = FakeSession([
@@ -557,6 +613,22 @@ class ConfigTests(unittest.TestCase):
             self.assertTrue(search.get("query"))
             self.assertTrue(search.get("category"))
             self.assertNotIn("license:", search["query"])
+
+    def test_searches_do_not_match_readme(self):
+        for search in self.config["github_searches"]:
+            self.assertNotIn("readme", search["query"])
+
+    def test_search_limits_are_positive_integers(self):
+        limit = self.config.get("github_max_per_search")
+        self.assertTrue(isinstance(limit, int) and limit > 0)
+        for search in self.config["github_searches"]:
+            if "max_results" in search:
+                self.assertTrue(isinstance(search["max_results"], int) and search["max_results"] > 0)
+
+    def test_required_topics_are_configured(self):
+        topics = self.config.get("required_topics", [])
+        self.assertTrue(topics)
+        self.assertEqual(topics, [t.lower() for t in topics])
 
     def test_license_allowlist_is_not_empty(self):
         self.assertTrue(self.config["allowed_spdx_licenses"])
