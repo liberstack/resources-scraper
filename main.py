@@ -17,6 +17,9 @@ GITHUB_API = "https://api.github.com/search/repositories"
 USER_AGENT = "resources-scraper/1.0"
 
 RETRY_STATUS = {403, 429, 500, 502, 503, 504}
+SECONDARY_LIMIT_MARKERS = ("secondary rate limit", "abuse detection")
+SECONDARY_LIMIT_WAIT = 60
+PORTUGUESE_CATEGORY = "Em português"
 TIMESTAMP_RE = re.compile(r"^> Atualizado automaticamente em:.*$", re.MULTILINE)
 CONTROL_RE = re.compile(r"[\x00-\x08\x0b-\x1f\x7f]")
 MD_SPECIAL_RE = re.compile(r"([\\`*_\[\]<>|~])")
@@ -24,6 +27,10 @@ MD_SPECIAL_RE = re.compile(r"([\\`*_\[\]<>|~])")
 
 class CollectionError(Exception):
     """Coleta incompleta: o catálogo existente não deve ser sobrescrito."""
+
+
+class IncompleteSearchError(requests.RequestException):
+    """O GitHub respondeu 200, mas com 'incomplete_results': true em todas as tentativas."""
 
 
 # ---------------------------------------------------------------------------
@@ -61,6 +68,8 @@ def normalize_url(url):
 
     port_part = f":{port}" if port and port not in (80, 443) else ""
     path = parts.path.rstrip("/")
+    if host == "github.com":
+        path = path.lower()  # dono e nome de repositório não diferenciam maiúsculas
     query_items = sorted(
         (key, value)
         for key, value in parse_qsl(parts.query, keep_blank_values=True)
@@ -145,6 +154,25 @@ def matches_any_term(text, terms):
     return False
 
 
+def matches_exclude_term(value, terms, exceptions=()):
+    """Termo delimitado por separadores, com plural opcional.
+
+    'agent' casa com 'ai-agents', mas não com 'reagent'. As exceções (ex.: 'user-agent')
+    são removidas do texto antes da comparação. '_' e '-' são equivalentes.
+    """
+    def normalize(text):
+        return str(text or "").lower().replace("_", "-")
+
+    def pattern(term):
+        core = re.escape(normalize(term).strip("-"))
+        return r"(?<![a-z0-9])" + core + r"s?(?![a-z0-9])"
+
+    text = normalize(value)
+    for exception in exceptions:
+        text = re.sub(pattern(exception), " ", text)
+    return any(re.search(pattern(term), text) for term in terms)
+
+
 def is_mostly_latin(text, max_non_latin_ratio=0.15):
     """False para descrições majoritariamente em CJK, cirílico etc. Sem letras = aceita."""
     letters = [char for char in str(text or "") if char.isalpha()]
@@ -185,11 +213,10 @@ def passes_quality_filters(repo, config, now=None):
         if not required & topics:
             return False
 
-    haystack = " ".join(
-        [repo.get("full_name") or "", *(repo.get("topics") or [])]
-    ).lower()
-    for term in config.get("exclude_terms", []):
-        if term.lower() in haystack:
+    exclude_terms = config.get("exclude_terms", [])
+    exceptions = config.get("exclude_term_exceptions", [])
+    for value in [repo.get("full_name") or "", *(repo.get("topics") or [])]:
+        if matches_exclude_term(value, exclude_terms, exceptions):
             return False
 
     max_days = config.get("max_days_since_push")
@@ -207,6 +234,7 @@ def passes_quality_filters(repo, config, now=None):
 def _retry_wait(response, attempt, backoff):
     """Segundos até a próxima tentativa, ou None quando não vale a pena tentar de novo."""
     headers = {str(k).lower(): v for k, v in (response.headers or {}).items()}
+    body = str(getattr(response, "text", "") or "").lower()
 
     retry_after = headers.get("retry-after")
     if retry_after is not None and str(retry_after).isdigit():
@@ -217,6 +245,9 @@ def _retry_wait(response, attempt, backoff):
         if reset is not None and str(reset).isdigit():
             return max(0, int(reset) - int(time.time())) + 1
         return backoff * (2 ** attempt)
+
+    if response.status_code in (403, 429) and any(m in body for m in SECONDARY_LIMIT_MARKERS):
+        return SECONDARY_LIMIT_WAIT * (2 ** attempt)
 
     if response.status_code == 403:
         return None  # 403 "de verdade" (sem sinal de rate limit): repetir não adianta
@@ -301,18 +332,28 @@ def search_github(query, category, config, session=None, sleep=time.sleep, now=N
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
-    response = get_with_retry(
-        session, GITHUB_API, params=params, headers=headers,
-        timeout=config.get("request_timeout_seconds", 20),
-        retries=config.get("max_retries", 3),
-        backoff=config.get("retry_backoff_seconds", 2),
-        max_wait=config.get("max_retry_wait_seconds", 30),
-        sleep=sleep,
-    )
+    retries = config.get("max_retries", 3)
+    backoff = config.get("retry_backoff_seconds", 2)
+    max_wait = config.get("max_retry_wait_seconds", 30)
+    for attempt in range(retries + 1):
+        response = get_with_retry(
+            session, GITHUB_API, params=params, headers=headers,
+            timeout=config.get("request_timeout_seconds", 20),
+            retries=retries, backoff=backoff, max_wait=max_wait, sleep=sleep,
+        )
+        payload = response.json()
+        if not payload.get("incomplete_results"):
+            break
+        if attempt < retries:
+            sleep(min(backoff * (2 ** attempt), max_wait))
+    else:
+        raise IncompleteSearchError(
+            f"resultados incompletos (incomplete_results) após {retries + 1} tentativa(s)"
+        )
 
     resources = []
     allowed = set(config.get("allowed_spdx_licenses", []))
-    for repo in response.json().get("items", []):
+    for repo in payload.get("items", []):
         license_info = repo.get("license")
         if not is_allowed_license(license_info, allowed):
             continue
@@ -345,8 +386,6 @@ def collect_resources(config, session=None, sleep=time.sleep):
     searches = config.get("github_searches", [])
     delay = config.get("request_delay_seconds", 1)
 
-    errors = []
-    github_count = 0
     for index, search in enumerate(searches):
         if index and delay:
             sleep(delay)
@@ -357,30 +396,41 @@ def collect_resources(config, session=None, sleep=time.sleep):
                 limit=search.get("max_results", config.get("github_max_per_search")),
             )
         except requests.RequestException as error:
-            errors.append(f"- busca '{search['query']}': {error}")
-            continue
-        github_count += len(found)
+            # A coleta será descartada de qualquer forma: não gasta tempo nas buscas restantes.
+            raise CollectionError(
+                f"Falha na busca do GitHub '{search['query']}': {error}"
+            ) from error
         resources.extend(found)
 
-    if errors:
-        raise CollectionError("Falha em buscas do GitHub:\n" + "\n".join(errors))
-
+    resources = deduplicate_resources(resources)
+    github_count = sum(1 for r in resources if r.get("origin") == "github")
     minimum = config.get("min_github_resources", 0)
     if searches and github_count < minimum:
         raise CollectionError(
             f"Apenas {github_count} repositórios do GitHub passaram nos filtros "
             f"(mínimo esperado: {minimum}). Resultado suspeito; catálogo mantido."
         )
-    return deduplicate_resources(resources)
+    return resources
 
 
 def deduplicate_resources(resources):
-    """Remove duplicados (curados vencem) e ordena: categoria, curados A-Z, depois GitHub por stars."""
+    """Remove duplicados e ordena: categoria, curados A-Z, depois GitHub por faixa de stars e título.
+
+    Em duplicados, curados vencem; entre repositórios do GitHub, vence a categoria em português.
+    A ordenação usa a faixa (e não o valor exato) para que poucas estrelas novas não gerem commit.
+    """
     unique = {}
     for resource in resources:
         url = resource.get("url")
         key = normalize_url(url)
-        if key and is_safe_url(url) and key not in unique:
+        if not key or not is_safe_url(url):
+            continue
+        current = unique.get(key)
+        if current is None or (
+            current.get("origin") == resource.get("origin") == "github"
+            and resource.get("category") == PORTUGUESE_CATEGORY
+            and current.get("category") != PORTUGUESE_CATEGORY
+        ):
             unique[key] = resource
 
     def sort_key(item):
@@ -388,7 +438,7 @@ def deduplicate_resources(resources):
         return (
             (item.get("category") or "").lower(),
             1 if is_github else 0,
-            -(item.get("stars") or 0),
+            -stars_floor(item.get("stars")),
             (item.get("title") or "").lower(),
         )
 

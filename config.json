@@ -3,7 +3,7 @@
   "request_delay_seconds": 2,
   "max_retries": 3,
   "retry_backoff_seconds": 2,
-  "max_retry_wait_seconds": 30,
+  "max_retry_wait_seconds": 120,
   "check_curated_links": true,
   "github_per_page": 100,
   "github_max_per_search": 12,
@@ -17,13 +17,17 @@
     "cheatsheet",
     "cheat-sheet",
     "dotfiles",
-    "-list",
+    "reading-list",
+    "resource-list",
+    "curated-list",
     "free-programming-books",
-    "zh_cn",
-    "-zh",
+    "zh",
     "agent",
     "claude",
     "skills"
+  ],
+  "exclude_term_exceptions": [
+    "user-agent"
   ],
   "required_topics": [
     "tutorial",

@@ -1,21 +1,21 @@
 name: Resources Scraper
 
 on:
+  push:
+    paths-ignore:
+      - "data/**"
+  pull_request:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
-
-concurrency:
-  group: resources-scraper
-  cancel-in-progress: false
+  contents: read
 
 jobs:
-  collect-resources:
+  test:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
 
     steps:
       - name: Checkout repository
@@ -33,7 +33,32 @@ jobs:
       - name: Run tests
         run: python -m unittest -v
 
-      # Termina com erro (sem alterar data/resources.md) se a coleta ficar incompleta.
+  # Só coleta e commita no agendamento ou na execução manual; push e PR rodam apenas os testes.
+  collect-resources:
+    needs: test
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: resources-scraper
+      cancel-in-progress: false
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Termina com erro (sem alterar os arquivos em data/) se a coleta ficar incompleta.
       - name: Collect learning resources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

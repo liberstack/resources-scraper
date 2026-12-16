@@ -36,8 +36,9 @@ from main import (
 # ---------------------------------------------------------------------------
 
 class FakeResponse:
-    def __init__(self, status_code=200, payload=None, headers=None):
+    def __init__(self, status_code=200, payload=None, headers=None, text=""):
         self.status_code = status_code
+        self.text = text
         self._payload = payload if payload is not None else {}
         self.headers = headers or {}
 
@@ -194,6 +195,12 @@ class UrlTests(unittest.TestCase):
             normalize_url("https://e.com/x?id=1"), normalize_url("https://e.com/x?id=2")
         )
 
+    def test_github_paths_are_case_insensitive(self):
+        self.assertEqual(
+            normalize_url("https://github.com/User/Repo"),
+            normalize_url("https://github.com/user/repo"),
+        )
+
     def test_unsafe_urls_are_dropped(self):
         resources = [
             {"title": "Mau", "url": "javascript:alert(1)", "category": "X"},
@@ -241,6 +248,29 @@ class RenderingTests(unittest.TestCase):
         self.assertIn(r"\[bar\]", output)
         self.assertIn(r"\|", output)
         self.assertNotIn("[clique](http://evil.example)", output)
+
+    def test_order_is_stable_within_the_same_star_range(self):
+        def titles(a, b):
+            resources = [
+                {"title": t, "url": f"https://github.com/u/{t}", "category": "P",
+                 "origin": "github", "stars": n}
+                for t, n in (("a", a), ("b", b))
+            ]
+            return [r["title"] for r in deduplicate_resources(resources)]
+
+        self.assertEqual(titles(350, 349), titles(350, 351))
+        self.assertEqual(titles(350, 410), ["b", "a"])
+
+    def test_portuguese_category_wins_among_github_duplicates(self):
+        def repo(category, origin="github"):
+            return {"title": "u/curso", "url": "https://github.com/u/curso",
+                    "category": category, "origin": origin}
+
+        en, pt = repo("Python"), repo("Em português")
+        for order in ([en, pt], [pt, en]):
+            self.assertEqual(deduplicate_resources(order), [pt])
+        curated = repo("Python", origin="curated")
+        self.assertEqual(deduplicate_resources([curated, pt]), [curated])
 
     def test_format_stars_uses_ranges(self):
         self.assertEqual(format_stars(1500), "1k+")
@@ -350,6 +380,22 @@ class QualityFilterTests(unittest.TestCase):
             with self.subTest(name):
                 self.assertFalse(passes_quality_filters(make_repo(name), config))
 
+    def test_exclude_terms_with_real_config(self):
+        config = load_config()
+        for topic in ("linked-list", "todo-list", "user-agent", "user-agents", "reagent"):
+            with self.subTest(aceita=topic):
+                self.assertTrue(passes_quality_filters(
+                    make_repo(topics=["tutorial", topic]), config))
+        for topic in ("awesome-list", "ai-agents", "coding-interview", "reading-list",
+                      "interviews", "zh_cn", "claude"):
+            with self.subTest(rejeita=topic):
+                self.assertFalse(passes_quality_filters(
+                    make_repo(topics=["tutorial", topic]), config))
+
+    def test_exception_does_not_hide_another_excluded_term(self):
+        repo = make_repo("user/user-agent-for-ai-agents")
+        self.assertFalse(passes_quality_filters(repo, load_config()))
+
     def test_rejects_non_latin_descriptions(self):
         repo = make_repo(description="免费的计算机编程类中文书籍，欢迎投稿")
         self.assertFalse(passes_quality_filters(repo, self.config))
@@ -433,6 +479,13 @@ class RetryTests(unittest.TestCase):
         self.assertEqual(len(session.calls), 1)
         self.assertEqual(sleeps, [])
 
+    def test_secondary_rate_limit_without_headers_is_retried(self):
+        body = '{"message": "You have exceeded a secondary rate limit."}'
+        session = FakeSession([FakeResponse(403, text=body), FakeResponse(200)])
+        sleeps = []
+        get_with_retry(session, "u", max_wait=120, sleep=sleeps.append)
+        self.assertEqual(sleeps, [60])
+
     def test_retries_connection_errors(self):
         session = FakeSession([requests.ConnectionError("boom"), FakeResponse(200)])
         response = get_with_retry(session, "u", sleep=no_sleep)
@@ -505,6 +558,35 @@ class CollectionTests(unittest.TestCase):
         ])
         with self.assertRaises(CollectionError):
             collect_resources(base_config(), session=session, sleep=no_sleep)
+
+    def test_incomplete_results_are_retried(self):
+        session = FakeSession([
+            FakeResponse(200, {"incomplete_results": True, "items": [make_repo("user/parcial")]}),
+            FakeResponse(200, {"incomplete_results": False, "items": [make_repo("user/completo")]}),
+        ])
+        result = search_github("x", "Python", base_config(max_retries=1),
+                               session=session, sleep=no_sleep)
+        self.assertEqual([r["title"] for r in result], ["user/completo"])
+
+    def test_persistent_incomplete_results_abort_collection(self):
+        partial = FakeResponse(200, {"incomplete_results": True, "items": [make_repo()]})
+        session = FakeSession([partial] * 3)
+        with self.assertRaisesRegex(CollectionError, "incomplete_results"):
+            collect_resources(base_config(max_retries=2), session=session, sleep=no_sleep)
+        self.assertEqual(len(session.calls), 3)
+
+    def test_collection_stops_at_first_failed_search(self):
+        session = FakeSession([FakeResponse(500), FakeResponse(200, {"items": []})])
+        with self.assertRaises(CollectionError):
+            collect_resources(base_config(), session=session, sleep=no_sleep)
+        self.assertEqual(len(session.calls), 1)
+
+    def test_minimum_counts_unique_repositories(self):
+        items = [make_repo(f"user/r{i}") for i in range(5)]
+        session = FakeSession([FakeResponse(200, {"items": items}) for _ in range(2)])
+        with self.assertRaises(CollectionError):
+            collect_resources(base_config(min_github_resources=10),
+                              session=session, sleep=no_sleep)
 
     def test_collect_raises_when_github_yield_is_suspiciously_low(self):
         session = FakeSession([

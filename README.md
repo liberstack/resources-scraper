@@ -11,8 +11,8 @@ O projeto combina uma lista curada manualmente com buscas na API do GitHub por r
 - Filtro por licença aprovada (allowlist SPDX).
 - Filtros de qualidade: o repositório precisa ter ao menos um tópico educacional (`tutorial`, `course`, `curso`, `learn`...), descrição em alfabeto latino (corte de 15% de caracteres não latinos) e atividade recente; são descartados arquivados, forks, sem descrição, com poucas estrelas e com nomes/tópicos de listas, dumps ou fora de escopo (`awesome`, `interview`, `agent`, `claude`, `free-programming-books`...) e com palavras de assuntos fora do foco ou de espanhol na descrição (`crypto`, `trading`, `keylogger`, `desde cero`...).
 - Limite de resultados por busca, para nenhuma categoria dominar o catálogo.
-- Deduplicação de URLs (ignora `http`/`https`, `www.`, barra final, fragmento e parâmetros `utm_*`).
-- Ordenação por categoria: curados primeiro (ordem alfabética), depois repositórios do GitHub por estrelas.
+- Deduplicação de URLs (ignora `http`/`https`, `www.`, barra final, fragmento, parâmetros `utm_*` e, no GitHub, maiúsculas/minúsculas). Se um repositório aparece em uma busca em inglês e em uma em português, fica em "Em português".
+- Ordenação por categoria: curados primeiro (ordem alfabética), depois repositórios do GitHub por faixa de estrelas e, dentro da faixa, por nome.
 - Escape de Markdown em títulos e descrições; URLs que não sejam `http(s)` são descartadas.
 - Retry com backoff exponencial, respeitando `Retry-After` e os limites de taxa da API.
 - Verificação informativa de links quebrados nos recursos curados.
@@ -62,13 +62,13 @@ resources-scraper/
 
 ### Falhas na coleta
 
-Se qualquer busca do GitHub falhar (rate limit, erro 5xx, timeout) mesmo após as tentativas, ou se o total de repositórios aprovados ficar abaixo de `min_github_resources`, a execução **termina com erro e não altera nenhum dos dois arquivos**. O workflow falha e o GitHub avisa, em vez de commitar um catálogo reduzido.
+Se qualquer busca do GitHub falhar (rate limit, erro 5xx, timeout ou `incomplete_results`) mesmo após as tentativas, ou se o total de repositórios aprovados ficar abaixo de `min_github_resources`, a execução **termina com erro e não altera nenhum dos dois arquivos**. O workflow falha e o GitHub avisa, em vez de commitar um catálogo reduzido.
 
-Erros 403 sem sinal de rate limit não são repetidos. Esperas maiores que `max_retry_wait_seconds` também falham imediatamente.
+Erros 403 sem sinal de rate limit (nos headers ou na mensagem de rate limit secundário) não são repetidos. Esperas maiores que `max_retry_wait_seconds` também falham imediatamente.
 
 ### Estrelas
 
-O Markdown mostra faixas (`300+`, `1k+`) e o JSON traz o limite inferior da faixa (`stars_min`: 300, 1000), em vez do número exato, para que a variação diária de estrelas não gere commits desnecessários. A ordenação usa o valor real.
+O Markdown mostra faixas (`300+`, `1k+`) e o JSON traz o limite inferior da faixa (`stars_min`: 300, 1000), em vez do número exato, para que a variação diária de estrelas não gere commits desnecessários. A ordenação também usa a faixa, com desempate por nome; o valor exato só define quais repositórios entram no limite de cada busca.
 
 ## Requisitos
 
@@ -149,7 +149,8 @@ Tudo é controlado por `config.json`:
 | `max_days_since_push` | Idade máxima do último push. |
 | `min_github_resources` | Mínimo de repositórios aprovados; abaixo disso a coleta falha. |
 | `required_topics` | O repositório precisa ter pelo menos um destes tópicos (em minúsculas). Vazio desativa o filtro. |
-| `exclude_terms` | Termos (substring) que descartam repositórios pelo nome ou tópicos. |
+| `exclude_terms` | Termos que descartam repositórios pelo nome ou tópicos. Casam com palavras delimitadas por `-`, `_`, `/` etc., com plural opcional (`agent` pega `ai-agents`, não `reagent`). |
+| `exclude_term_exceptions` | Expressões ignoradas ao aplicar `exclude_terms` (ex.: `user-agent`). |
 | `exclude_text_terms` | Palavras inteiras que descartam repositórios quando aparecem no nome, descrição ou tópicos. |
 | `allowed_spdx_licenses` | Licenças SPDX aprovadas. |
 | `curated_resources` | Recursos curados manualmente. |
@@ -188,14 +189,10 @@ Workflow:
 .github/workflows/resources.yml
 ```
 
-Etapas:
+Jobs:
 
-1. Faz checkout do repositório.
-2. Configura o Python.
-3. Instala as dependências.
-4. Roda os testes.
-5. Coleta os recursos (falha sem alterar nada se a coleta estiver incompleta).
-6. Commita `data/resources.md` e `data/resources.json` somente se houve mudança.
+1. `test`: roda os testes em todo push (exceto mudanças só em `data/`), em pull requests, no agendamento e na execução manual.
+2. `collect-resources`: só no agendamento ou na execução manual, e só se os testes passarem. Coleta os recursos (falha sem alterar nada se a coleta estiver incompleta) e commita `data/resources.md` e `data/resources.json` somente se houve mudança.
 
 ### Agendamento
 
