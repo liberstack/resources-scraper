@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 20:38 UTC",
+  "generated_at": "2026-12-16 21:59 UTC",
   "total": 69,
   "resources": [
     {
@@ -411,6 +411,18 @@
       "stars_min": 2000
     },
     {
+      "title": "dwyl/javascript-todo-list-tutorial",
+      "url": "https://github.com/dwyl/javascript-todo-list-tutorial",
+      "category": "JavaScript",
+      "description": "✅ A step-by-step complete beginner example/tutorial for building a Todo List App (TodoMVC) from scratch in JavaScript following Test Driven Development (TDD) best practice. 🌱",
+      "kind": "Repositório / material didático",
+      "access": "Gratuito",
+      "license": "GPL-2.0",
+      "source": "GitHub",
+      "origin": "github",
+      "stars_min": 800
+    },
+    {
       "title": "stackblitz/tutorialkit",
       "url": "https://github.com/stackblitz/tutorialkit",
       "category": "JavaScript",
@@ -471,13 +483,13 @@
       "stars_min": 300
     },
     {
-      "title": "sgratzl/d3tutorial",
-      "url": "https://github.com/sgratzl/d3tutorial",
+      "title": "jadjoubran/codetogo.io",
+      "url": "https://github.com/jadjoubran/codetogo.io",
       "category": "JavaScript",
-      "description": "📊📈 A D3 v7 tutorial - interactive bar chart and multiple coordinated views (MCV)",
+      "description": "🚀 JavaScript code to go - Find updated snippets for common JavaScript use cases",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
-      "license": "BSD-3-Clause",
+      "license": "MIT",
       "source": "GitHub",
       "origin": "github",
       "stars_min": 200
@@ -495,25 +507,13 @@
       "stars_min": 200
     },
     {
-      "title": "mateuszsokola/2048-in-react",
-      "url": "https://github.com/mateuszsokola/2048-in-react",
+      "title": "sgratzl/d3tutorial",
+      "url": "https://github.com/sgratzl/d3tutorial",
       "category": "JavaScript",
-      "description": ":joystick: 2048 game in Next.js with awesome animations!",
+      "description": "📊📈 A D3 v7 tutorial - interactive bar chart and multiple coordinated views (MCV)",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
-      "license": "MIT",
-      "source": "GitHub",
-      "origin": "github",
-      "stars_min": 200
-    },
-    {
-      "title": "jadjoubran/codetogo.io",
-      "url": "https://github.com/jadjoubran/codetogo.io",
-      "category": "JavaScript",
-      "description": "🚀 JavaScript code to go - Find updated snippets for common JavaScript use cases",
-      "kind": "Repositório / material didático",
-      "access": "Gratuito",
-      "license": "MIT",
+      "license": "BSD-3-Clause",
       "source": "GitHub",
       "origin": "github",
       "stars_min": 200
@@ -675,10 +675,10 @@
       "stars_min": 2000
     },
     {
-      "title": "wsvincent/djangoforbeginners",
-      "url": "https://github.com/wsvincent/djangoforbeginners",
+      "title": "ericmjl/Network-Analysis-Made-Simple",
+      "url": "https://github.com/ericmjl/Network-Analysis-Made-Simple",
       "category": "Python",
-      "description": "Source code for Django For Beginners, Fifth Edition.",
+      "description": "An introduction to network analysis and applied graph theory using Python and NetworkX",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",
@@ -699,10 +699,10 @@
       "stars_min": 1000
     },
     {
-      "title": "ericmjl/Network-Analysis-Made-Simple",
-      "url": "https://github.com/ericmjl/Network-Analysis-Made-Simple",
+      "title": "wsvincent/djangoforbeginners",
+      "url": "https://github.com/wsvincent/djangoforbeginners",
       "category": "Python",
-      "description": "An introduction to network analysis and applied graph theory using Python and NetworkX",
+      "description": "Source code for Django For Beginners, Fifth Edition.",
       "kind": "Repositório / material didático",
       "access": "Gratuito",
       "license": "MIT",

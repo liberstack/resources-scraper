@@ -1,6 +1,6 @@
 # Recursos Gratuitos para Aprender Programação
 
-> Atualizado automaticamente em: 2026-12-15 20:38 UTC
+> Atualizado automaticamente em: 2026-12-16 21:59 UTC
 
 **69 recursos catalogados.**
 
@@ -178,6 +178,11 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 2k+
+- **[dwyl/javascript-todo-list-tutorial](https://github.com/dwyl/javascript-todo-list-tutorial)**
+  - ✅ A step-by-step complete beginner example/tutorial for building a Todo List App (TodoMVC) from scratch in JavaScript following Test Driven Development (TDD) best practice. 🌱
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-2.0
+  - Fonte: GitHub
+  - Estrelas no GitHub: 800+
 - **[stackblitz/tutorialkit](https://github.com/stackblitz/tutorialkit)**
   - TutorialKit by StackBlitz - Create interactive tutorials powered by the WebContainer API
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
@@ -203,9 +208,9 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: Apache-2.0
   - Fonte: GitHub
   - Estrelas no GitHub: 300+
-- **[sgratzl/d3tutorial](https://github.com/sgratzl/d3tutorial)**
-  - 📊📈 A D3 v7 tutorial - interactive bar chart and multiple coordinated views (MCV)
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: BSD-3-Clause
+- **[jadjoubran/codetogo.io](https://github.com/jadjoubran/codetogo.io)**
+  - 🚀 JavaScript code to go - Find updated snippets for common JavaScript use cases
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 200+
 - **[Novout/vue4noobs](https://github.com/Novout/vue4noobs)**
@@ -213,14 +218,9 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 200+
-- **[mateuszsokola/2048-in-react](https://github.com/mateuszsokola/2048-in-react)**
-  - :joystick: 2048 game in Next.js with awesome animations!
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - Estrelas no GitHub: 200+
-- **[jadjoubran/codetogo.io](https://github.com/jadjoubran/codetogo.io)**
-  - 🚀 JavaScript code to go - Find updated snippets for common JavaScript use cases
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+- **[sgratzl/d3tutorial](https://github.com/sgratzl/d3tutorial)**
+  - 📊📈 A D3 v7 tutorial - interactive bar chart and multiple coordinated views (MCV)
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: BSD-3-Clause
   - Fonte: GitHub
   - Estrelas no GitHub: 200+
 - **[naveen-kumawat/Flower](https://github.com/naveen-kumawat/Flower)**
@@ -288,8 +288,8 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 2k+
-- **[wsvincent/djangoforbeginners](https://github.com/wsvincent/djangoforbeginners)**
-  - Source code for Django For Beginners, Fifth Edition.
+- **[ericmjl/Network-Analysis-Made-Simple](https://github.com/ericmjl/Network-Analysis-Made-Simple)**
+  - An introduction to network analysis and applied graph theory using Python and NetworkX
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 1k+
@@ -298,8 +298,8 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: GPL-3.0
   - Fonte: GitHub
   - Estrelas no GitHub: 1k+
-- **[ericmjl/Network-Analysis-Made-Simple](https://github.com/ericmjl/Network-Analysis-Made-Simple)**
-  - An introduction to network analysis and applied graph theory using Python and NetworkX
+- **[wsvincent/djangoforbeginners](https://github.com/wsvincent/djangoforbeginners)**
+  - Source code for Django For Beginners, Fifth Edition.
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 1k+
