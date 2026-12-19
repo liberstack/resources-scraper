@@ -1,6 +1,6 @@
 # Recursos Gratuitos para Aprender Programação
 
-> Atualizado automaticamente em: 2026-12-16 21:59 UTC
+> Atualizado automaticamente em: 2026-12-19 02:57 UTC
 
 **69 recursos catalogados.**
 
@@ -283,11 +283,6 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 2k+
-- **[talkpython/100daysofcode-with-python-course](https://github.com/talkpython/100daysofcode-with-python-course)**
-  - Course materials and handouts for #100DaysOfCode in Python course
-  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
-  - Fonte: GitHub
-  - Estrelas no GitHub: 2k+
 - **[ericmjl/Network-Analysis-Made-Simple](https://github.com/ericmjl/Network-Analysis-Made-Simple)**
   - An introduction to network analysis and applied graph theory using Python and NetworkX
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
@@ -303,6 +298,11 @@ Materiais gratuitos para estudo de programação. Acesso gratuito não significa
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
   - Fonte: GitHub
   - Estrelas no GitHub: 1k+
+- **[ceccopierangiolieugenio/pyTermTk](https://github.com/ceccopierangiolieugenio/pyTermTk)**
+  - Python Terminal Toolkit - a Spiced Up Cross Compatible TUI Library 🌶️
+  - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
+  - Fonte: GitHub
+  - Estrelas no GitHub: 900+
 - **[spiside/pdb-tutorial](https://github.com/spiside/pdb-tutorial)**
   - A simple tutorial about effectively using pdb
   - Tipo: Repositório / material didático | Acesso: Gratuito | Licença: MIT
